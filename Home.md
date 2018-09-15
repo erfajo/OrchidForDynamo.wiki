@@ -4,7 +4,7 @@
 <p>
 
 <details><summary>Sigma.Document</summary>
-<img src="Orchid.Generic.Applications.Sigma.Document.Small.png" /> # Sigma.Document  
+<img src="Orchid.Generic.Applications.Sigma.Document.Small.png" /> *Sigma.Document*  
 
 Hierarchy: Applications, Sigma  
 
