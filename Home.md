@@ -1,6 +1,7 @@
 # Orchid Dictionary
 
 <details><summary>Applications.Sigma</summary>  
+<img src="Orchid.Generic.Applications.Sigma.Document.Large.png" width="96" /> 
 <p>
 <img src="Orchid.Generic.Applications.Sigma.Document.Large.png" width="96" /> 
 Sigma.Document(System.String)
