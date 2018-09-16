@@ -1,9 +1,9 @@
 # Orchid Dictionary
 
-[Applications](.#Orchid-Applications)  
-[Core](.#Orchid-Core)  
-[Elements](.#Orchid-Elements)  
-[FamilyDocument](.#Orchid-FamilyDocument)  
+[Applications](.#orchid-applications)  
+[Core](.#orchid-core)  
+[Elements](.#orchid-elements)  
+[FamilyDocument](.#orchid-familydocument)  
 
 
 ## Orchid Applications  
