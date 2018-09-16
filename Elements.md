@@ -1,5 +1,3 @@
-# Orchid Elements  
-  
 ### Hierarchy: Orchid.Elements.Selection
 **Description:** Methods for selecting elements<br>
 <br>
