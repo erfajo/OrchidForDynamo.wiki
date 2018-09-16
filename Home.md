@@ -4,15 +4,14 @@
 [Elements](.#orchid-elements)  
 [FamilyDocument](.#orchid-familydocument)  
 [Applications](.#orchid-applications)  
-
-  
-  
+<br>
+<br>
 # Orchid Core  
   
 ### Hierarchy: Orchid.Core.Directory
 Description: Directory methods for core processes<br>
 <br>
-<img src="nodeImg/Orchid.Generic.Core.Directory.ContentsAll.Small.png" border="1" /><br>
+<img src="nodeImg/Orchid.Generic.Core.Directory.ContentsAll.Small.png" border="1"><br>
 Node: Orchid.Core.Directory.ContentsAll<br>
 (System.String,System.String,System.Boolean)<br>
 Description: Get the files in a directory and its subdirectories. Does not<br>
@@ -23,7 +22,6 @@ Input: directoryDirectory to get contents of<br>
 Input: searchStringSearch string used to filter results<br>
 Input: deepSearchSearch option used to search in all subfolders<br>
 Output: fileFile<br>
-<br>
 <br>
 ### Hierarchy: Orchid.Core.Document
 Description: Document methods<br>
@@ -83,7 +81,6 @@ Description: Import Image into document<br>
 Input: path --> Image path including file name and extension<br>
 Output: ImageType --> ImageType<br>
 <br>
-<br>
 ### Hierarchy: Orchid.Core.File
 Description: File methods for core processes<br>
 <br>
@@ -132,7 +129,6 @@ Input: extensionThe file extension<br>
 Input: sourceNameThe name of the source file<br>
 Input: targetNameThe name of the target file<br>
 Output: fileFile<br>
-<br>
 <br>
 ### Hierarchy: Orchid.Core.List
 Description: List methods for core processes<br>
@@ -241,7 +237,6 @@ Output: groupslist of sublist, with items grouped by like key values<br>
 Output: unique keyskey value corresponding to each group<br>
 <search>list;group;equal;groupbyequal;</search><br>
 <br>
-<br>
 ### Hierarchy: Orchid.Core.Object
 Description: Objects methods for core processes<br>
 <br>
@@ -269,7 +264,6 @@ Description: Convert Autodesk Revit elements to Dynamo elements<br>
 Input: element --> Autodesk.DB.Element<br>
 Output: Element --> Revit.Elements.Element<br>
 <br>
-<br>
 ### Hierarchy: Orchid.Core.Scripting
 Description: Scripting methods for core processes<br>
 <br>
@@ -292,9 +286,8 @@ Input: pathPath to file. Note: do not send a list of files as input!<br>
 Input: fileFilename including file extension<br>
 Input: refreshToggle true/false for refreshing<br>
 Output: scriptScript<br>
-
-
-
+<br>
+<br>
 # Orchid Elements  
   
 ### Hierarchy: Orchid.Elements.Selection
@@ -328,7 +321,6 @@ Output: Element --> Element<br>
 Output: Category --> Category<br>
 Output: CategoryType --> CategoryType<br>
 <br>
-<br>
 ### Hierarchy: Orchid.Elements.Family
 Description: FamilyType methods for elements<br>
 <br>
@@ -339,7 +331,6 @@ Description: Open family document by family <br>
 <br>
 Input: family --> family<br>
 Output: Document --> Autodesk.DB.Document<br>
-<br>
 <br>
 ### Hierarchy: Orchid.Elements.FamilyType
 Description: FamilyType methods for elements<br>
@@ -359,7 +350,6 @@ Description: Create family type by name <br>
 Input: familyName --> The name of the family type<br>
 Output: FamilyType --> FamilyType<br>
 <br>
-<br>
 ### Hierarchy: Orchid.Elements.Floor
 Description: Floor methods for elements<br>
 <br>
@@ -372,7 +362,6 @@ Input: element --> Element(s)<br>
 Input: value --> Load value<br>
 Input: areaLoadType --> AreaLoadType<br>
 Output: value --> Load value<br>
-<br>
 <br>
 ### Hierarchy: Orchid.Elements.Parameter
 Description: Methods for parameters<br>
@@ -413,7 +402,6 @@ Description: Delete parameter by name in the project<br>
 <br>
 Input: parameterName --> The name of the parameter to delete<br>
 <br>
-<br>
 ### Hierarchy: Orchid.Elements.SystemFamily
 Description: Methods for system families<br>
 <br>
@@ -427,7 +415,6 @@ Input: elementType --> The name of the system family type<br>
 Input: material --> The material (dynamo type)<br>
 Input: index --> The index to set<br>
 Output: ElementType --> FamilyType<br>
-<br>
 <br>
 ### Hierarchy: Orchid.Elements.Boolean
 Description: Boolean methods for elements<br>
@@ -453,7 +440,6 @@ Description: Get the element face flip condition, output as boolean<br>
 <br>
 Input: element --> List of elements<br>
 Output: bool --> List of booleans<br>
-<br>
 <br>
 ### Hierarchy: Orchid.Elements.Element
 Description: Methods for elements<br>
@@ -506,9 +492,8 @@ Description: Set (structural) element analytical location<br>
 Input: element --> Element(s)<br>
 Input: location --> Element analytical location<br>
 Output: Element --> Analytical floor element<br>
-
-
-
+<br>
+<br>
 # Orchid FamilyDocument  
   
 ### Hierarchy: Orchid.FamilyDocument.Document
@@ -546,7 +531,6 @@ Input: familyDocument --> Family document (rfa) as Autodesk.DB.Document<br>
 Input: category --> Gategory as string<br>
 Output: Document --> Family document (rfa) as Autodesk.DB.Document<br>
 <br>
-<br>
 ### Hierarchy: Orchid.FamilyDocument.Family
 Description: Families methods for families<br>
 <br>
@@ -558,7 +542,6 @@ Description: Get nested family in the familyDocument<br>
 Input: familyDocument --> Family document (rfa) as Autodesk.DB.Document<br>
 Output: Document --> Family document (rfa) as Autodesk.DB.Document<br>
 Output: Family --> Autodesk.DB.Family<br>
-<br>
 <br>
 ### Hierarchy: Orchid.FamilyDocument.FamilyType
 Description: Families methods for family types<br>
@@ -618,7 +601,6 @@ Input: familyDocument --> Family document (rfa) as Autodesk.DB.Document<br>
 Output: Document --> Family document (rfa) as Autodesk.DB.Document<br>
 Output: FamilyType --> Autodesk.DB.FamilySymbol<br>
 <br>
-<br>
 ### Hierarchy: Orchid.FamilyDocument.Formula
 Description: Families methods for formulas<br>
 <br>
@@ -648,7 +630,6 @@ Description: Remove family formula value by name<br>
 Input: familyDocument --> Family document (rfa) as Autodesk.DB.Document<br>
 Input: parameterName --> The name of the parameter to remove formula<br>
 Output: Document --> Family document (rfa) as Autodesk.DB.Document<br>
-<br>
 <br>
 ### Hierarchy: Orchid.FamilyDocument.Parameter
 Description: Families methods for parameters<br>
@@ -757,9 +738,8 @@ Input: familyType --> Nested element (family type) in the familyDocument<br>
 Input: documentParameter --> The name of the familyDocument parameter to be associated<br>
 Input: familyParameter --> The name of the nested element parameter to be associated<br>
 Output: Document --> Family document (rfa) as Autodesk.DB.Document<br>
-
-
-
+<br>
+<br>
 # Orchid Applications  
   
 ### Hierarchy: Orchid.Applications.Sigma
