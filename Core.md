@@ -3,7 +3,7 @@
 <br>
 <img src="nodeImg/Orchid.Generic.Core.Directory.ContentsAll.Small.png" border="1" /><br>
 **Node:** Orchid.Core.Directory.ContentsAll<br>
-(System.String,System.String,System.Boolean)<br>
+_(System.String,System.String,System.Boolean)_<br>
 **Description:** Get the files in a directory and its subdirectories. Does not<br>
 include hidden or readonly files (and thereby system files).<br>
 Use string for extension type or * for all filetypes!<br>
@@ -24,7 +24,7 @@ Use string for extension type or * for all filetypes!<br>
 <br>
 <img src="nodeImg/Orchid.Revit.Core.Document.Name.Small.png" border="1" /><br>
 **Node:** Orchid.Core.Document.Name<br>
-(Autodesk.DB.Document)<br>
+_(Autodesk.DB.Document)_<br>
 **Description:** Get the current document name<br>
 <br>
 **Input:** document --> The name of the document<br>
@@ -32,7 +32,7 @@ Use string for extension type or * for all filetypes!<br>
 <br>
 <img src="nodeImg/Orchid.Revit.Core.Document.BackgroundOpen.Small.png" border="1" /><br>
 **Node:** Orchid.Core.Document.BackgroundOpen<br>
-(System.String)<br>
+_(System.String)_<br>
 **Description:** Open documents in background<br>
 <br>
 **Input:** file --> File (path) to open in the background<br>
@@ -40,7 +40,7 @@ Use string for extension type or * for all filetypes!<br>
 <br>
 <img src="nodeImg/Orchid.Revit.Core.Document.Save.Small.png" border="1" /><br>
 **Node:** Orchid.Core.Document.Save<br>
-(Autodesk.DB.Document)<br>
+_(Autodesk.DB.Document)_<br>
 **Description:** Save document<br>
 <br>
 **Input:** document --> Autodesk.DB.Document<br>
@@ -48,7 +48,7 @@ Use string for extension type or * for all filetypes!<br>
 <br>
 <img src="nodeImg/Orchid.Revit.Core.Document.SaveAs.Small.png" border="1" /><br>
 **Node:** Orchid.Core.Document.SaveAs<br>
-(Autodesk.DB.Document,System.String)<br>
+_(Autodesk.DB.Document,System.String)_<br>
 **Description:** SaveAs document<br>
 <br>
 **Input:** document --> Autodesk.DB.Document<br>
@@ -57,7 +57,7 @@ Use string for extension type or * for all filetypes!<br>
 <br>
 <img src="nodeImg/Orchid.Revit.Core.Document.Close.Small.png" border="1" /><br>
 **Node:** Orchid.Core.Document.Close<br>
-(Autodesk.DB.Document,System.Boolean)<br>
+_(Autodesk.DB.Document,System.Boolean)_<br>
 **Description:** Close document<br>
 <br>
 **Input:** document --> Autodesk.DB.Document<br>
@@ -66,7 +66,7 @@ Use string for extension type or * for all filetypes!<br>
 <br>
 <img src="nodeImg/Orchid.Revit.Core.Document.ImportImage.Small.png" border="1" /><br>
 **Node:** Orchid.Core.Document.ImportImage<br>
-(System.String)<br>
+_(System.String)_<br>
 **Description:** Import Image into document<br>
 <br>
 **Input:** path --> Image path including file name and extension<br>
@@ -77,7 +77,7 @@ Use string for extension type or * for all filetypes!<br>
 <br>
 <img src="nodeImg/Orchid.Revit.Core.File.NewProject.Small.png" border="1" /><br>
 **Node:** Orchid.Core.File.NewProject<br>
-(System.Collections.IList{System.String},System.Collections.IList{System.String})<br>
+_(System.Collections.IList{System.String},System.Collections.IList{System.String})_<br>
 **Description:** Create new project by name<br>
 <br>
 **Input:** file --> File(s), must be new project file name(s) incl. path<br>
@@ -86,7 +86,7 @@ Use string for extension type or * for all filetypes!<br>
 <br>
 <img src="nodeImg/Orchid.Revit.Core.File.SaveFamily.Small.png" border="1" /><br>
 **Node:** Orchid.Core.File.SaveFamily<br>
-(System.String,System.Collections.IList{Revit.Elements.Family},System.Boolean,System.Boolean)<br>
+_(System.String,System.Collections.IList{Revit.Elements.Family},System.Boolean,System.Boolean)_<br>
 **Description:** Save family by name<br>
 <br>
 **Input:** path --> Path to save files(s)<br>
@@ -97,7 +97,7 @@ Use string for extension type or * for all filetypes!<br>
 <br>
 <img src="nodeImg/Orchid.Revit.Core.File.LoadFamily.Small.png" border="1" /><br>
 **Node:** Orchid.Core.File.LoadFamily<br>
-(System.Collections.IList{System.String})<br>
+_(System.Collections.IList{System.String})_<br>
 **Description:** Load family by file name, same core process as FamilyDocument.LoadFamily<br>
 <br>
 **Input:** family --> Path to the family file(s)<br>
@@ -105,7 +105,7 @@ Use string for extension type or * for all filetypes!<br>
 <br>
 <img src="nodeImg/Orchid.Revit.Core.File.LoadFamily.Small.png" border="1" /><br>
 **Node:** Orchid.Core.File.LoadFamily<br>
-(System.Collections.IList{System.String},System.Collections.IList{System.String})<br>
+_(System.Collections.IList{System.String},System.Collections.IList{System.String})_<br>
 **Description:** Open document and load family by path, existing families will be overwritten,<br>
 and families is upgraded if needed. Documents will be saved and closed.<br>
 <br>
@@ -115,7 +115,7 @@ and families is upgraded if needed. Documents will be saved and closed.<br>
 <br>
 <img src="nodeImg/Orchid.Generic.Core.File.Rename.Small.png" border="1" /><br>
 **Node:** Orchid.Core.File.Rename<br>
-(System.String,System.String,System.Collections.IList{System.String},System.Collections.IList{System.String})<br>
+_(System.String,System.String,System.Collections.IList{System.String},System.Collections.IList{System.String})_<br>
 **Description:** Rename file<br>
 <br>
 **Input:** directoryThe directory path as string<br>
@@ -129,7 +129,7 @@ and families is upgraded if needed. Documents will be saved and closed.<br>
 <br>
 <img src="nodeImg/Orchid.Generic.Core.List.Clean.Small.png" border="1" /><br>
 **Node:** Orchid.Core.List.Clean<br>
-(System.Collections.IList,System.Collections.IList)<br>
+_(System.Collections.IList,System.Collections.IList)_<br>
 **Description:** Clean nD list<br>
 <br>
 **Input:** listList<br>
@@ -137,7 +137,7 @@ and families is upgraded if needed. Documents will be saved and closed.<br>
 **Output:** listList<br>
 <img src="nodeImg/Orchid.Generic.Core.List.Replace.Small.png" border="1" /><br>
 **Node:** Orchid.Core.List.Replace<br>
-(System.Collections.IList,System.Collections.IList,System.Object)<br>
+_(System.Collections.IList,System.Collections.IList,System.Object)_<br>
 **Description:** Replace item in nD list<br>
 <br>
 **Input:** listList<br>
@@ -147,7 +147,7 @@ and families is upgraded if needed. Documents will be saved and closed.<br>
 <br>
 <img src="nodeImg/Orchid.Generic.Core.List.Sort.Small.png" border="1" /><br>
 **Node:** Orchid.Core.List.Sort<br>
-(System.Collections.IList,System.Boolean)<br>
+_(System.Collections.IList,System.Boolean)_<br>
 **Description:** Sort elements using the PC 'locale'. Sort elements recursively preserving elements types and elements structure.<br>
 <br>
 **Input:** listList of values<br>
@@ -156,7 +156,7 @@ and families is upgraded if needed. Documents will be saved and closed.<br>
 <br>
 <img src="nodeImg/Orchid.Generic.Core.List.SortNatural.Small.png" border="1" /><br>
 **Node:** Orchid.Core.List.SortNatural<br>
-(System.Collections.IList,System.Boolean)<br>
+_(System.Collections.IList,System.Boolean)_<br>
 **Description:** Sort elements using the PC 'locale'. Sort elements recursively<br>
 preserving elements types and elements structure.Sort elements in natural<br>
 sort order by splitting digits from string and add leading zeros.<br>
@@ -168,7 +168,7 @@ http://en.wikipedia.org/wiki/Natural_sort_order<br>
 <br>
 <img src="nodeImg/Orchid.Generic.Core.List.SortGroupByKey.Small.png" border="1" /><br>
 **Node:** Orchid.Core.List.SortGroupByKey<br>
-(System.Collections.IList,System.Collections.IList,System.Collections.IList)<br>
+_(System.Collections.IList,System.Collections.IList,System.Collections.IList)_<br>
 **Description:** Sort and group items into sub-lists based on their like key values<br>
 <br>
 **Input:** listList of items to group as sublists<br>
@@ -180,7 +180,7 @@ http://en.wikipedia.org/wiki/Natural_sort_order<br>
 <br>
 <img src="nodeImg/Orchid.Generic.Core.List.IndexOf.Small.png" border="1" /><br>
 **Node:** Orchid.Core.List.IndexOf<br>
-(System.Collections.IList,System.String)<br>
+_(System.Collections.IList,System.String)_<br>
 **Description:** Returns the index (the full path) of the member in nD list<br>
 <br>
 **Input:** listlist of values<br>
@@ -189,7 +189,7 @@ http://en.wikipedia.org/wiki/Natural_sort_order<br>
 <br>
 <img src="nodeImg/Orchid.Generic.Core.List.GetItemAtIndex.Small.png" border="1" /><br>
 **Node:** Orchid.Core.List.GetItemAtIndex<br>
-(System.Collections.IList,System.Collections.IList)<br>
+_(System.Collections.IList,System.Collections.IList)_<br>
 **Description:** Get an item from the given list that's located at the specified index (the full path) in nD list<br>
 <br>
 **Input:** listlist to fetch an item from<br>
@@ -198,7 +198,7 @@ http://en.wikipedia.org/wiki/Natural_sort_order<br>
 <br>
 <img src="nodeImg/Orchid.Generic.Core.List.ReplaceItemAtIndex.Small.png" border="1" /><br>
 **Node:** Orchid.Core.List.ReplaceItemAtIndex<br>
-(System.Collections.IList,System.Collections.IList,System.Object)<br>
+_(System.Collections.IList,System.Collections.IList,System.Object)_<br>
 **Description:** Replace an item from the given list that's located at the specified index (the full path) in nD list<br>
 <br>
 **Input:** listlist to replace an item in<br>
@@ -208,7 +208,7 @@ http://en.wikipedia.org/wiki/Natural_sort_order<br>
 <br>
 <img src="nodeImg/Orchid.Generic.Core.List.FilterByKey.Small.png" border="1" /><br>
 **Node:** Orchid.Core.List.FilterByKey<br>
-(System.Collections.IList,System.Collections.IList,System.Collections.IList,System.Collections.IList)<br>
+_(System.Collections.IList,System.Collections.IList,System.Collections.IList,System.Collections.IList)_<br>
 **Description:** Filter two list items based on common key values<br>
 <br>
 **Input:** list1Items from list 1<br>
@@ -221,7 +221,7 @@ http://en.wikipedia.org/wiki/Natural_sort_order<br>
 <br>
 <img src="nodeImg/Orchid.Generic.Core.List.SummationByKey.Small.png" border="1" /><br>
 **Node:** Orchid.Core.List.SummationByKey<br>
-(System.Collections.IList,System.Collections.IList)<br>
+_(System.Collections.IList,System.Collections.IList)_<br>
 **Description:** Summarize items and group by key values<br>
 <br>
 **Input:** listList of items as int and double to group and summarize as sublists<br>
@@ -232,7 +232,7 @@ http://en.wikipedia.org/wiki/Natural_sort_order<br>
 <br>
 <img src="nodeImg/Orchid.Generic.Core.List.GroupByEqual.Small.png" border="1" /><br>
 **Node:** Orchid.Core.List.GroupByEqual<br>
-(System.Collections.IList)<br>
+_(System.Collections.IList)_<br>
 **Description:** Group items into sub-lists based on being equal<br>
 <br>
 **Input:** listList of items to group as sublists<br>
@@ -245,7 +245,7 @@ http://en.wikipedia.org/wiki/Natural_sort_order<br>
 <br>
 <img src="nodeImg/Orchid.Generic.Core.Object.Hashing.Small.png" border="1" /><br>
 **Node:** Orchid.Core.Object.Hashing<br>
-(System.Object)<br>
+_(System.Object)_<br>
 **Description:** Input is transferred to output along with its hassing value.<br>
 <br>
 **Input:** elementelement<br>
@@ -254,7 +254,7 @@ http://en.wikipedia.org/wiki/Natural_sort_order<br>
 <br>
 <img src="nodeImg/Orchid.Revit.Core.Object.ToAutodeskElement.Small.png" border="1" /><br>
 **Node:** Orchid.Core.Object.ToAutodeskElement<br>
-(Revit.Elements.Element)<br>
+_(Revit.Elements.Element)_<br>
 **Description:** Convert Dynamo elements to Autodesk Revit elements<br>
 <br>
 **Input:** element --> Revit.Elements.Element<br>
@@ -262,7 +262,7 @@ http://en.wikipedia.org/wiki/Natural_sort_order<br>
 <br>
 <img src="nodeImg/Orchid.Revit.Core.Object.ToDynamoElement.Small.png" border="1" /><br>
 **Node:** Orchid.Core.Object.ToDynamoElement<br>
-(Autodesk.DB.Element)<br>
+_(Autodesk.DB.Element)_<br>
 **Description:** Convert Autodesk Revit elements to Dynamo elements<br>
 <br>
 **Input:** element --> Autodesk.DB.Element<br>
@@ -285,7 +285,7 @@ http://en.wikipedia.org/wiki/Natural_sort_order<br>
 <br>
 <img src="nodeImg/Orchid.Generic.Core.Scripting.ScriptFileReader.Small.png" border="1" /><br>
 **Node:** Orchid.Core.Scripting.ScriptFileReader<br>
-(System.String,System.String,System.Boolean)<br>
+_(System.String,System.String,System.Boolean)_<br>
 **Description:** Read 'script' file content, with refreshing option.<br>
 <br>
 **Input:** pathPath to file. Note: do not send a list of files as input!<br>
