@@ -1,13 +1,12 @@
- # Orchid Dictionary
+# Orchid Dictionary
 
-[Applications](#Orchid-Applications)  
-[Core](#Orchid-Core)  
-[Elements](#Orchid-Elements)  
-[FamilyDocument](#Orchid-FamilyDocument)  
+[Applications](.#Orchid-Applications)  
+[Core](.#Orchid-Core)  
+[Elements](.#Orchid-Elements)  
+[FamilyDocument](.#Orchid-FamilyDocument)  
 
 
-
-## Orchid Applications
+## Orchid Applications  
 
 ### Hierarchy: Orchid.Applications.Sigma
 Description: Sigma methods<br>
