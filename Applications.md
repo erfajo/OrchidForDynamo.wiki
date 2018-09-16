@@ -1,7 +1,7 @@
 ### Hierarchy: Orchid.Applications.Sigma
 **Description:** Sigma methods<br>
 <br>
-<img src="nodeImg/Orchid.Generic.Applications.Sigma.Document.Small.png" style="background-color:black" /><br>
+<img src="nodeImg/Orchid.Generic.Applications.Sigma.Document.Small.png" style="background-color:black"><br>
 **Node:** Orchid.Applications.Sigma.Document<br>
 _(System.String)_<br>
 **Description:** Open Sigma Estimate project file or create a new empty Sigma document <br>
@@ -9,7 +9,7 @@ _(System.String)_<br>
 **Input:** filePath and Filename for Sigma Estimate document (file) including extension!, default will create a new empty Sigma document<br>
 **Output:** documentSigma Estimate document<br>
 <br>
-<img src="nodeImg/Orchid.Generic.Applications.Sigma.SetData.Small.png" border="1" /><br>
+<img src="nodeImg/Orchid.Generic.Applications.Sigma.SetData.Small.png" border="1"><br>
 **Node:** Orchid.Applications.Sigma.SetData<br>
 _(System.Object,System.Collections.IList,System.Boolean,System.Collections.IList)_<br>
 **Description:** Set Revit data in Sigma Estimate project<br>
