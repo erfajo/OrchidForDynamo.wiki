@@ -3,7 +3,7 @@
 [[test|test.md]]
 
 
-[Applications](https://github.com/erfajo/OrchidForDynamo/wiki/Applications.md)  
+[Applications](#https://github.com/erfajo/OrchidForDynamo/wiki/Applications.md)  
 [Core](https://github.com/erfajo/OrchidForDynamo/wiki/Core.md)  
 [Elements](https://github.com/erfajo/OrchidForDynamo/wiki/Elements.md)  
 [FamilyDocument](https://github.com/erfajo/OrchidForDynamo/wiki/FamilyDocument.md)  
