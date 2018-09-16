@@ -836,7 +836,7 @@ then a default family type will be created named as the familyDocument.<br>
 (System.Collections.IList,System.Collections.IList,System.String,System.String,System.String,System.Double,System.Boolean)<br>
 **Description:** Create Sigma Estimate component data<br>
 <br>
-**Input:** componentTree --> List containing the structure as strings {"number","text"}\nAt least one 'level' is needed!<br>
+**Input:** componentTree --> List containing the structure as strings {"number","text"}. At least one 'level' is needed!<br>
 **Input:** element --> Element(s)<br>
 **Input:** parameterName --> Property identity field for Sigma<br>
 **Input:** revitUnit --> Element quantity (Pcs, Length, Area, Volume)<br>
@@ -850,7 +850,7 @@ then a default family type will be created named as the familyDocument.<br>
 (System.Collections.IList,System.Collections.IList,System.String,System.Double,System.String,System.Double,System.Boolean)<br>
 **Description:** Create Sigma Estimate component data by quantity<br>
 <br>
-**Input:** componentTreeList containing the structure as strings {"number","text"}\nAt least one 'level' is needed!<br>
+**Input:** componentTreeList containing the structure as strings {"number","text"}. At least one 'level' is needed!<br>
 **Input:** elementElement(s)<br>
 **Input:** parameterNameProperty identity field for Sigma<br>
 **Input:** quantityQuantity as numeric value<br>
