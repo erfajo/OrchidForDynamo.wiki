@@ -1,13 +1,13 @@
- # Orchid Dictionary  
+# Orchid Dictionary
   
-### Hierarchy: Orchid.Applications.Sigma  
-Description: Sigma methods  
+### Hierarchy: Orchid.Applications.Sigma
+Description: Sigma methods
   
   
-<img src="nodeImg/Orchid.Generic.Applications.Sigma.Document.Small.png" />   
-Node: Orchid.Applications.Sigma.Document  
-(System.String)  
-Description: Open Sigma Estimate project file or create a new empty Sigma document   
+<img src="nodeImg/Orchid.Generic.Applications.Sigma.Document.Small.png" />
+Node: Orchid.Applications.Sigma.Document
+(System.String)
+Description: Open Sigma Estimate project file or create a new empty Sigma document
   
 Input: filePath and Filename for Sigma Estimate document (file) including extension!, default will create a new empty Sigma document  
 Output: documentSigma Estimate document  
