@@ -1,66 +1,125 @@
- # Orchid Dictionary
+# Orchid Dictionary
 
-### Hierarchy: Orchid.Applications.Sigma
-Description: Sigma methods<br>
+[Core](.#orchid-core)  
+[Elements](.#orchid-elements)  
+[FamilyDocument](.#orchid-familydocument)  
+[Applications](.#orchid-applications)  
 <br>
 <br>
-<img src="nodeImg/Orchid.Generic.Applications.Sigma.Document.Small.png" /> <br>
-Node: Orchid.Applications.Sigma.Document<br>
+# Orchid Core  
+  
+### Hierarchy: Orchid.Core.Directory
+Description: Directory methods for core processes<br>
+<br>
+<img src="nodeImg/Orchid.Generic.Core.Directory.ContentsAll.Small.png" border="1"><br>
+**Node:** Orchid.Core.Directory.ContentsAll<br>
+(System.String,System.String,System.Boolean)<br>
+Description: Get the files in a directory and its subdirectories. Does not<br>
+include hidden or readonly files (and thereby system files).<br>
+Use string for extension type or * for all filetypes!<br>
+<br>
+Input: directoryDirectory to get contents of<br>
+Input: searchStringSearch string used to filter results<br>
+Input: deepSearchSearch option used to search in all subfolders<br>
+Output: fileFile<br>
+<br>
+### Hierarchy: Orchid.Core.Document
+Description: Document methods<br>
+<br>
+<img src="nodeImg/Orchid.Revit.Core.Document.Current.Small.png" border="1" /><br>
+Node: Orchid.Core.Document.Current<br>
+Description: Get current document<br>
+<br>
+Output: Document --> Autodesk.DB.Document<br>
+<br>
+<img src="nodeImg/Orchid.Revit.Core.Document.Name.Small.png" border="1" /><br>
+Node: Orchid.Core.Document.Name<br>
+(Autodesk.DB.Document)<br>
+Description: Get the current document name<br>
+<br>
+Input: document --> The name of the document<br>
+Output: string --> string<br>
+<img src="nodeImg/Orchid.Revit.Core.Document.BackgroundOpen.Small.png" border="1" /><br>
+Node: Orchid.Core.Document.BackgroundOpen<br>
 (System.String)<br>
-Description: Open Sigma Estimate project file or create a new empty Sigma document <br>
+Description: Open documents in background<br>
 <br>
-Input: filePath and Filename for Sigma Estimate document (file) including extension!, default will create a new empty Sigma document<br>
-Output: documentSigma Estimate document<br>
+Input: file --> File (path) to open in the background<br>
+Output: Document --> Autodesk.DB.Document<br>
 <br>
-<img src="nodeImg/Orchid.Generic.Applications.Sigma.SetData.Small.png" /> <br>
-Node: Orchid.Applications.Sigma.SetData<br>
-(System.Object,System.Collections.IList,System.Boolean,System.Collections.IList)<br>
-Description: Set Revit data in Sigma Estimate project<br>
+<img src="nodeImg/Orchid.Revit.Core.Document.Save.Small.png" border="1" /><br>
+Node: Orchid.Core.Document.Save<br>
+(Autodesk.DB.Document)<br>
+Description: Save document<br>
 <br>
-Input: documentSigma Estimate document, default is the active Sigma project<br>
-Input: branchRootBranch root where data should be written (or None)<br>
-Input: clearingCleaning sub component(s)<br>
-Input: componentData from (Sigma) Component node<br>
-Output: watchAdd a watch node to verify the data processing<br>
+Input: document --> Autodesk.DB.Document<br>
+Output: Document --> Autodesk.DB.Document<br>
 <br>
-<img src="nodeImg/Orchid.Generic.Applications.Sigma.Clearing.Small.png" /> <br>
-Node: Orchid.Applications.Sigma.Clearing<br>
-(System.Object,System.Collections.IList)<br>
-Description: Clear a branch in Sigma Estimate for sub component<br>
+<img src="nodeImg/Orchid.Revit.Core.Document.SaveAs.Small.png" border="1" /><br>
+Node: Orchid.Core.Document.SaveAs<br>
+(Autodesk.DB.Document,System.String)<br>
+Description: SaveAs document<br>
 <br>
-Input: documentSigma Estimate document, default is the active Sigma project<br>
-Input: branchBranch where sub component is going to be cleaned<br>
-Output: watchAdd a watch node to verify the data processing<br>
+Input: document --> Autodesk.DB.Document<br>
+Input: name --> Name for the document incl. path<br>
+Output: Document --> Autodesk.DB.Document<br>
 <br>
-<img src="nodeImg/Orchid.Generic.Applications.Sigma.Delete.Small.png" /> <br>
-Node: Orchid.Applications.Sigma.Delete<br>
-(System.Object,System.Collections.IList)<br>
-Description: Delete a branch in Sigma Estimate<br>
+<img src="nodeImg/Orchid.Revit.Core.Document.Close.Small.png" border="1" /><br>
+Node: Orchid.Core.Document.Close<br>
+(Autodesk.DB.Document,System.Boolean)<br>
+Description: Close document<br>
 <br>
-Input: documentSigma Estimate document, default is the active Sigma project<br>
-Input: branchBranch to be deleted<br>
-Output: watchAdd a watch node to verify the data processing<br>
+Input: document --> Autodesk.DB.Document<br>
+Input: save --> Save opened document?<br>
+Output: watch --> Add a watch node to verify the data processing<br>
 <br>
-<img src="nodeImg/Orchid.Generic.Applications.Sigma.ComponentByQuantity.Small.png" /> <br>
-Node: Orchid.Applications.Sigma.ComponentByQuantity<br>
-(System.Collections.IList,System.Collections.IList,System.String,System.Double,System.String,System.Double,System.Boolean)<br>
-Description: Create Sigma Estimate component data by quantity<br>
+<img src="nodeImg/Orchid.Revit.Core.Document.ImportImage.Small.png" border="1" /><br>
+Node: Orchid.Core.Document.ImportImage<br>
+(System.String)<br>
+Description: Import Image into document<br>
 <br>
-Input: componentTreeList containing the structure as strings {"number","text"}\nAt least one 'level' is needed!<br>
-Input: elementElement(s)<br>
-Input: parameterNameProperty identity field for Sigma<br>
-Input: quantityQuantity as numeric value<br>
-Input: sigmaUnitUnit identifier for Sigma<br>
-Input: sigmaRegulationRegulation for the Sigma Component<br>
-Input: instanceComponent as instances or summarized/nTrue select Data to be Instances, False select Data to be summarized<br>
-Output: componentComponent<br>
-<br>
+Input: path --> Image path including file name and extension<br>
+Output: ImageType --> ImageType<br>
 <br>
 ### Hierarchy: Orchid.Core.File
 Description: File methods for core processes<br>
 <br>
+<img src="nodeImg/Orchid.Revit.Core.File.NewProject.Small.png" border="1" /><br>
+Node: Orchid.Core.File.NewProject<br>
+(System.Collections.IList{System.String},System.Collections.IList{System.String})<br>
+Description: Create new project by name<br>
 <br>
-<img src="nodeImg/Orchid.Generic.Core.File.Rename.Small.png" /> <br>
+Input: file --> File(s), must be new project file name(s) incl. path<br>
+Input: template --> Template(s) incl. path<br>
+Output: watch --> Add a watch node to verify the data processing<br>
+<img src="nodeImg/Orchid.Revit.Core.File.SaveFamily.Small.png" border="1" /><br>
+Node: Orchid.Core.File.SaveFamily<br>
+(System.String,System.Collections.IList{Revit.Elements.Family},System.Boolean,System.Boolean)<br>
+Description: Save family by name<br>
+<br>
+Input: path --> Path to save files(s)<br>
+Input: family --> Family to be saved<br>
+Input: subfolder --> Create subfolder by category?<br>
+Input: overwrite --> Overwrite existing families?<br>
+Output: watch --> Add a watch node to verify the data processing<br>
+<img src="nodeImg/Orchid.Revit.Core.File.LoadFamily.Small.png" border="1" /><br>
+Node: Orchid.Core.File.LoadFamily<br>
+(System.Collections.IList{System.String})<br>
+Description: Load family by file name, same core process as FamilyDocument.LoadFamily<br>
+<br>
+Input: family --> Path to the family file(s)<br>
+Output: Family --> Family<br>
+<img src="nodeImg/Orchid.Revit.Core.File.LoadFamily.Small.png" border="1" /><br>
+Node: Orchid.Core.File.LoadFamily<br>
+(System.Collections.IList{System.String},System.Collections.IList{System.String})<br>
+Description: Open document and load family by path, existing families will be overwritten,<br>
+and families is upgraded if needed. Documents will be saved and closed.<br>
+<br>
+Input: document --> Path to the documents file(s)<br>
+Input: family --> Path to the family file(s)<br>
+Output: Family --> Family<br>
+<br>
+<img src="nodeImg/Orchid.Generic.Core.File.Rename.Small.png" border="1" /><br>
 Node: Orchid.Core.File.Rename<br>
 (System.String,System.String,System.Collections.IList{System.String},System.Collections.IList{System.String})<br>
 Description: Rename file<br>
@@ -71,12 +130,10 @@ Input: sourceNameThe name of the source file<br>
 Input: targetNameThe name of the target file<br>
 Output: fileFile<br>
 <br>
-<br>
 ### Hierarchy: Orchid.Core.List
 Description: List methods for core processes<br>
 <br>
-<br>
-<img src="nodeImg/Orchid.Generic.Core.List.Clean.Small.png" /> <br>
+<img src="nodeImg/Orchid.Generic.Core.List.Clean.Small.png" border="1" /><br>
 Node: Orchid.Core.List.Clean<br>
 (System.Collections.IList,System.Collections.IList)<br>
 Description: Clean nD list<br>
@@ -84,8 +141,7 @@ Description: Clean nD list<br>
 Input: listList<br>
 Input: searchForItem(s) to search for<br>
 Output: listList<br>
-<br>
-<img src="nodeImg/Orchid.Generic.Core.List.Replace.Small.png" /> <br>
+<img src="nodeImg/Orchid.Generic.Core.List.Replace.Small.png" border="1" /><br>
 Node: Orchid.Core.List.Replace<br>
 (System.Collections.IList,System.Collections.IList,System.Object)<br>
 Description: Replace item in nD list<br>
@@ -94,8 +150,7 @@ Input: listList<br>
 Input: searchForItem(s) to search for<br>
 Input: replaceWithReplacement value<br>
 Output: listList<br>
-<br>
-<img src="nodeImg/Orchid.Generic.Core.List.Sort.Small.png" /> <br>
+<img src="nodeImg/Orchid.Generic.Core.List.Sort.Small.png" border="1" /><br>
 Node: Orchid.Core.List.Sort<br>
 (System.Collections.IList,System.Boolean)<br>
 Description: Sort elements using the PC 'locale'. Sort elements recursively preserving elements types and elements structure.<br>
@@ -103,8 +158,7 @@ Description: Sort elements using the PC 'locale'. Sort elements recursively pres
 Input: listList of values<br>
 Input: descendingReturn the list in descending order?<br>
 Output: listList<br>
-<br>
-<img src="nodeImg/Orchid.Generic.Core.List.SortNatural.Small.png" /> <br>
+<img src="nodeImg/Orchid.Generic.Core.List.SortNatural.Small.png" border="1" /><br>
 Node: Orchid.Core.List.SortNatural<br>
 (System.Collections.IList,System.Boolean)<br>
 Description: Sort elements using the PC 'locale'. Sort elements recursively<br>
@@ -115,8 +169,7 @@ http://en.wikipedia.org/wiki/Natural_sort_order<br>
 Input: listlist of values<br>
 Input: descendingReturn the list in descending order?<br>
 Output: listList<br>
-<br>
-<img src="nodeImg/Orchid.Generic.Core.List.SortGroupByKey.Small.png" /> <br>
+<img src="nodeImg/Orchid.Generic.Core.List.SortGroupByKey.Small.png" border="1" /><br>
 Node: Orchid.Core.List.SortGroupByKey<br>
 (System.Collections.IList,System.Collections.IList,System.Collections.IList)<br>
 Description: Sort and group items into sub-lists based on their like key values<br>
@@ -127,8 +180,7 @@ Input: sortedKeysSorted unique keys, used for grouping the items by their key<br
 Output: groupslist of sublists, with items grouped by like key values<br>
 Output: unique keyskey value corresponding to each group<br>
 <search>list;sort;group;sortbykey;groupbykey;</search><br>
-<br>
-<img src="nodeImg/Orchid.Generic.Core.List.IndexOf.Small.png" /> <br>
+<img src="nodeImg/Orchid.Generic.Core.List.IndexOf.Small.png" border="1" /><br>
 Node: Orchid.Core.List.IndexOf<br>
 (System.Collections.IList,System.String)<br>
 Description: Returns the index (the full path) of the member in nD list<br>
@@ -136,8 +188,7 @@ Description: Returns the index (the full path) of the member in nD list<br>
 Input: listlist of values<br>
 Input: elementElement<br>
 Output: intList of indicies<br>
-<br>
-<img src="nodeImg/Orchid.Generic.Core.List.GetItemAtIndex.Small.png" /> <br>
+<img src="nodeImg/Orchid.Generic.Core.List.GetItemAtIndex.Small.png" border="1" /><br>
 Node: Orchid.Core.List.GetItemAtIndex<br>
 (System.Collections.IList,System.Collections.IList)<br>
 Description: Get an item from the given list that's located at the specified index (the full path) in nD list<br>
@@ -145,8 +196,7 @@ Description: Get an item from the given list that's located at the specified ind
 Input: listlist to fetch an item from<br>
 Input: indexindex of the item to be fetched<br>
 Output: itemitem in the list at the given index<br>
-<br>
-<img src="nodeImg/Orchid.Generic.Core.List.ReplaceItemAtIndex.Small.png" /> <br>
+<img src="nodeImg/Orchid.Generic.Core.List.ReplaceItemAtIndex.Small.png" border="1" /><br>
 Node: Orchid.Core.List.ReplaceItemAtIndex<br>
 (System.Collections.IList,System.Collections.IList,System.Object)<br>
 Description: Replace an item from the given list that's located at the specified index (the full path) in nD list<br>
@@ -155,8 +205,7 @@ Input: listlist to replace an item in<br>
 Input: indexindex of the item to be replaced<br>
 Input: itemthe item to insert<br>
 Output: listList<br>
-<br>
-<img src="nodeImg/Orchid.Generic.Core.List.FilterByKey.Small.png" /> <br>
+<img src="nodeImg/Orchid.Generic.Core.List.FilterByKey.Small.png" border="1" /><br>
 Node: Orchid.Core.List.FilterByKey<br>
 (System.Collections.IList,System.Collections.IList,System.Collections.IList,System.Collections.IList)<br>
 Description: Filter two list items based on common key values<br>
@@ -168,8 +217,7 @@ Input: key2Keys from list 2<br>
 Output: listAListA<br>
 Output: listBListB<br>
 Output: keyKey<br>
-<br>
-<img src="nodeImg/Orchid.Generic.Core.List.SummationByKey.Small.png" /> <br>
+<img src="nodeImg/Orchid.Generic.Core.List.SummationByKey.Small.png" border="1" /><br>
 Node: Orchid.Core.List.SummationByKey<br>
 (System.Collections.IList,System.Collections.IList)<br>
 Description: Summarize items and group by key values<br>
@@ -179,8 +227,7 @@ Input: keysKey values, one per item in the input list, used for grouping the ite
 Output: summarized groupslist of sublist, with items grouped and summarized by like key values<br>
 Output: unique keyskey value corresponding to each group<br>
 <search>list;group;summarize;summationbykey;</search><br>
-<br>
-<img src="nodeImg/Orchid.Generic.Core.List.GroupByEqual.Small.png" /> <br>
+<img src="nodeImg/Orchid.Generic.Core.List.GroupByEqual.Small.png" border="1" /><br>
 Node: Orchid.Core.List.GroupByEqual<br>
 (System.Collections.IList)<br>
 Description: Group items into sub-lists based on being equal<br>
@@ -190,12 +237,10 @@ Output: groupslist of sublist, with items grouped by like key values<br>
 Output: unique keyskey value corresponding to each group<br>
 <search>list;group;equal;groupbyequal;</search><br>
 <br>
-<br>
 ### Hierarchy: Orchid.Core.Object
 Description: Objects methods for core processes<br>
 <br>
-<br>
-<img src="nodeImg/Orchid.Generic.Core.Object.Hashing.Small.png" /> <br>
+<img src="nodeImg/Orchid.Generic.Core.Object.Hashing.Small.png" border="1" /><br>
 Node: Orchid.Core.Object.Hashing<br>
 (System.Object)<br>
 Description: Input is transferred to output along with its hassing value.<br>
@@ -204,24 +249,35 @@ Input: elementelement<br>
 Output: ElementElement<br>
 Output: hashingHashing value<br>
 <br>
+<img src="nodeImg/Orchid.Revit.Core.Object.ToAutodeskElement.Small.png" border="1" /><br>
+Node: Orchid.Core.Object.ToAutodeskElement<br>
+(Revit.Elements.Element)<br>
+Description: Convert Dynamo elements to Autodesk Revit elements<br>
+<br>
+Input: element --> Revit.Elements.Element<br>
+Output: Element --> Autodesk.DB.Element<br>
+<img src="nodeImg/Orchid.Revit.Core.Object.ToDynamoElement.Small.png" border="1" /><br>
+Node: Orchid.Core.Object.ToDynamoElement<br>
+(Autodesk.DB.Element)<br>
+Description: Convert Autodesk Revit elements to Dynamo elements<br>
+<br>
+Input: element --> Autodesk.DB.Element<br>
+Output: Element --> Revit.Elements.Element<br>
 <br>
 ### Hierarchy: Orchid.Core.Scripting
 Description: Scripting methods for core processes<br>
 <br>
-<br>
-<img src="nodeImg/Orchid.Generic.Core.Scripting.DynamoPackagesPath.Small.png" /> <br>
+<img src="nodeImg/Orchid.Generic.Core.Scripting.DynamoPackagesPath.Small.png" border="1" /><br>
 Node: Orchid.Core.Scripting.DynamoPackagesPath<br>
 Description: Get the path to the Dynamo package root folder.<br>
 <br>
 Output: stringPath<br>
-<br>
-<img src="nodeImg/Orchid.Generic.Core.Scripting.DynamoDefinitionsPath.Small.png" /> <br>
+<img src="nodeImg/Orchid.Generic.Core.Scripting.DynamoDefinitionsPath.Small.png" border="1" /><br>
 Node: Orchid.Core.Scripting.DynamoDefinitionsPath<br>
 Description: Get the path to the Dynamo definition root folder.<br>
 <br>
 Output: stringPath<br>
-<br>
-<img src="nodeImg/Orchid.Generic.Core.Scripting.ScriptFileReader.Small.png" /> <br>
+<img src="nodeImg/Orchid.Generic.Core.Scripting.ScriptFileReader.Small.png" border="1" /><br>
 Node: Orchid.Core.Scripting.ScriptFileReader<br>
 (System.String,System.String,System.Boolean)<br>
 Description: Read 'script' file content, with refreshing option.<br>
@@ -232,172 +288,12 @@ Input: refreshToggle true/false for refreshing<br>
 Output: scriptScript<br>
 <br>
 <br>
-### Hierarchy: Orchid.Core.Directory
-Description: Directory methods for core processes<br>
-<br>
-<br>
-<img src="nodeImg/Orchid.Generic.Core.Directory.ContentsAll.Small.png" /> <br>
-Node: Orchid.Core.Directory.ContentsAll<br>
-(System.String,System.String,System.Boolean)<br>
-Description: Get the files in a directory and its subdirectories. Does not<br>
-include hidden or readonly files (and thereby system files).<br>
-Use string for extension type or * for all filetypes!<br>
-<br>
-Input: directoryDirectory to get contents of<br>
-Input: searchStringSearch string used to filter results<br>
-Input: deepSearchSearch option used to search in all subfolders<br>
-Output: fileFile<br>
-<br>
-<br>
-### Hierarchy: Orchid.Applications.Sigma
-Description: Sigma methods (that needs RevitAPI)<br>
-<br>
-<br>
-<img src="nodeImg/Orchid.Revit.Applications.Sigma.Component.Small.png" /> <br>
-Node: Orchid.Applications.Sigma.Component<br>
-(System.Collections.IList,System.Collections.IList,System.String,System.String,System.String,System.Double,System.Boolean)<br>
-Description: Create Sigma Estimate component data<br>
-<br>
-Input: componentTree --> List containing the structure as strings {"number","text"}\nAt least one 'level' is needed!<br>
-Input: element --> Element(s)<br>
-Input: parameterName --> Property identity field for Sigma<br>
-Input: revitUnit --> Element quantity (Pcs, Length, Area, Volume)<br>
-Input: sigmaUnit --> Unit identifier for Sigma<br>
-Input: sigmaRegulation --> Regulation for the Sigma Component<br>
-Input: instance --> Component as instances or summarized/nTrue select Data to be Instances, False select Data to be summarized<br>
-Output: component --> Component<br>
-<br>
-<br>
-### Hierarchy: Orchid.Core.Document
-Description: Document methods<br>
-<br>
-<br>
-<img src="nodeImg/Orchid.Revit.Core.Document.Current.Small.png" /> <br>
-Node: Orchid.Core.Document.Current<br>
-Description: Get current document<br>
-<br>
-Output: Document --> Autodesk.DB.Document<br>
-<br>
-<img src="nodeImg/Orchid.Revit.Core.Document.Name.Small.png" /> <br>
-Node: Orchid.Core.Document.Name<br>
-(Autodesk.DB.Document)<br>
-Description: Get the current document name<br>
-<br>
-Input: document --> The name of the document<br>
-Output: string --> string<br>
-<br>
-<img src="nodeImg/Orchid.Revit.Core.Document.BackgroundOpen.Small.png" /> <br>
-Node: Orchid.Core.Document.BackgroundOpen<br>
-(System.String)<br>
-Description: Open documents in background<br>
-<br>
-Input: file --> File (path) to open in the background<br>
-Output: Document --> Autodesk.DB.Document<br>
-<br>
-<img src="nodeImg/Orchid.Revit.Core.Document.Save.Small.png" /> <br>
-Node: Orchid.Core.Document.Save<br>
-(Autodesk.DB.Document)<br>
-Description: Save document<br>
-<br>
-Input: document --> Autodesk.DB.Document<br>
-Output: Document --> Autodesk.DB.Document<br>
-<br>
-<img src="nodeImg/Orchid.Revit.Core.Document.SaveAs.Small.png" /> <br>
-Node: Orchid.Core.Document.SaveAs<br>
-(Autodesk.DB.Document,System.String)<br>
-Description: SaveAs document<br>
-<br>
-Input: document --> Autodesk.DB.Document<br>
-Input: name --> Name for the document incl. path<br>
-Output: Document --> Autodesk.DB.Document<br>
-<br>
-<img src="nodeImg/Orchid.Revit.Core.Document.Close.Small.png" /> <br>
-Node: Orchid.Core.Document.Close<br>
-(Autodesk.DB.Document,System.Boolean)<br>
-Description: Close document<br>
-<br>
-Input: document --> Autodesk.DB.Document<br>
-Input: save --> Save opened document?<br>
-Output: watch --> Add a watch node to verify the data processing<br>
-<br>
-<img src="nodeImg/Orchid.Revit.Core.Document.ImportImage.Small.png" /> <br>
-Node: Orchid.Core.Document.ImportImage<br>
-(System.String)<br>
-Description: Import Image into document<br>
-<br>
-Input: path --> Image path including file name and extension<br>
-Output: ImageType --> ImageType<br>
-<br>
-<br>
-### Hierarchy: Orchid.Core.File
-Description: File methods for core processes<br>
-<br>
-<br>
-<img src="nodeImg/Orchid.Revit.Core.File.NewProject.Small.png" /> <br>
-Node: Orchid.Core.File.NewProject<br>
-(System.Collections.IList{System.String},System.Collections.IList{System.String})<br>
-Description: Create new project by name<br>
-<br>
-Input: file --> File(s), must be new project file name(s) incl. path<br>
-Input: template --> Template(s) incl. path<br>
-Output: watch --> Add a watch node to verify the data processing<br>
-<br>
-<img src="nodeImg/Orchid.Revit.Core.File.SaveFamily.Small.png" /> <br>
-Node: Orchid.Core.File.SaveFamily<br>
-(System.String,System.Collections.IList{Revit.Elements.Family},System.Boolean,System.Boolean)<br>
-Description: Save family by name<br>
-<br>
-Input: path --> Path to save files(s)<br>
-Input: family --> Family to be saved<br>
-Input: subfolder --> Create subfolder by category?<br>
-Input: overwrite --> Overwrite existing families?<br>
-Output: watch --> Add a watch node to verify the data processing<br>
-<br>
-<img src="nodeImg/Orchid.Revit.Core.File.LoadFamily.Small.png" /> <br>
-Node: Orchid.Core.File.LoadFamily<br>
-(System.Collections.IList{System.String})<br>
-Description: Load family by file name, same core process as FamilyDocument.LoadFamily<br>
-<br>
-Input: family --> Path to the family file(s)<br>
-Output: Family --> Family<br>
-<br>
-<img src="nodeImg/Orchid.Revit.Core.File.LoadFamily.Small.png" /> <br>
-Node: Orchid.Core.File.LoadFamily<br>
-(System.Collections.IList{System.String},System.Collections.IList{System.String})<br>
-Description: Open document and load family by path, existing families will be overwritten,<br>
-and families is upgraded if needed. Documents will be saved and closed.<br>
-<br>
-Input: document --> Path to the documents file(s)<br>
-Input: family --> Path to the family file(s)<br>
-Output: Family --> Family<br>
-<br>
-<br>
-### Hierarchy: Orchid.Core.Object
-Description: Object methods<br>
-<br>
-<br>
-<img src="nodeImg/Orchid.Revit.Core.Object.ToAutodeskElement.Small.png" /> <br>
-Node: Orchid.Core.Object.ToAutodeskElement<br>
-(Revit.Elements.Element)<br>
-Description: Convert Dynamo elements to Autodesk Revit elements<br>
-<br>
-Input: element --> Revit.Elements.Element<br>
-Output: Element --> Autodesk.DB.Element<br>
-<br>
-<img src="nodeImg/Orchid.Revit.Core.Object.ToDynamoElement.Small.png" /> <br>
-Node: Orchid.Core.Object.ToDynamoElement<br>
-(Autodesk.DB.Element)<br>
-Description: Convert Autodesk Revit elements to Dynamo elements<br>
-<br>
-Input: element --> Autodesk.DB.Element<br>
-Output: Element --> Revit.Elements.Element<br>
-<br>
-<br>
+# Orchid Elements  
+  
 ### Hierarchy: Orchid.Elements.Selection
 Description: Methods for selecting elements<br>
 <br>
-<br>
-<img src="nodeImg/Orchid.Revit.Elements.Selection.ElementHasMaterial.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.Elements.Selection.ElementHasMaterial.Small.png" border="1" /><br>
 Node: Orchid.Elements.Selection.ElementHasMaterial<br>
 (System.Collections.IList{Autodesk.DB.Document})<br>
 Description: Get elements that has material quantities in document, return element grouped by category.<br>
@@ -405,8 +301,7 @@ Description: Get elements that has material quantities in document, return eleme
 Input: document --> Autodesk.DB.Document<br>
 Output: Element --> Element<br>
 Output: Category --> Category<br>
-<br>
-<img src="nodeImg/Orchid.Revit.Elements.Selection.ElementByCategory.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.Elements.Selection.ElementByCategory.Small.png" border="1" /><br>
 Node: Orchid.Elements.Selection.ElementByCategory<br>
 (System.Collections.IList{Autodesk.DB.Document},System.Collections.IList)<br>
 Description:Get all elements by category in document, return element grouped by category.<br>
@@ -415,8 +310,7 @@ Input: document --> Autodesk.DB.Document<br>
 Input: category --> Category<br>
 Output: Element --> Element<br>
 Output: Category --> Category<br>
-<br>
-<img src="nodeImg/Orchid.Revit.Elements.Selection.ElementByCategoryType.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.Elements.Selection.ElementByCategoryType.Small.png" border="1" /><br>
 Node: Orchid.Elements.Selection.ElementByCategoryType<br>
 (System.Collections.IList{Autodesk.DB.Document},System.Collections.IList{System.String})<br>
 Description: Get all elements by category in document, return element grouped by category and category type.<br>
@@ -427,12 +321,10 @@ Output: Element --> Element<br>
 Output: Category --> Category<br>
 Output: CategoryType --> CategoryType<br>
 <br>
-<br>
 ### Hierarchy: Orchid.Elements.Family
 Description: FamilyType methods for elements<br>
 <br>
-<br>
-<img src="nodeImg/Orchid.Revit.Elements.Family.GetFamilyDocument.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.Elements.Family.GetFamilyDocument.Small.png" border="1" /><br>
 Node: Orchid.Elements.Family.GetFamilyDocument<br>
 (System.Collections.IList)<br>
 Description: Open family document by family <br>
@@ -440,20 +332,17 @@ Description: Open family document by family <br>
 Input: family --> family<br>
 Output: Document --> Autodesk.DB.Document<br>
 <br>
-<br>
 ### Hierarchy: Orchid.Elements.FamilyType
 Description: FamilyType methods for elements<br>
 <br>
-<br>
-<img src="nodeImg/Orchid.Revit.Elements.FamilyType.GetFamilyDocument.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.Elements.FamilyType.GetFamilyDocument.Small.png" border="1" /><br>
 Node: Orchid.Elements.FamilyType.GetFamilyDocument<br>
 (System.Collections.IList)<br>
 Description: Open family document by family type<br>
 <br>
 Input: familyType --> family types<br>
 Output: Document --> Autodesk.DB.Document<br>
-<br>
-<img src="nodeImg/Orchid.Revit.Elements.FamilyType.ByFamilyName.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.Elements.FamilyType.ByFamilyName.Small.png" border="1" /><br>
 Node: Orchid.Elements.FamilyType.ByFamilyName<br>
 (System.Collections.IList)<br>
 Description: Create family type by name <br>
@@ -461,12 +350,10 @@ Description: Create family type by name <br>
 Input: familyName --> The name of the family type<br>
 Output: FamilyType --> FamilyType<br>
 <br>
-<br>
 ### Hierarchy: Orchid.Elements.Floor
 Description: Floor methods for elements<br>
 <br>
-<br>
-<img src="nodeImg/Orchid.Revit.Elements.Floor.SetAreaLoad.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.Elements.Floor.SetAreaLoad.Small.png" border="1" /><br>
 Node: Orchid.Elements.Floor.SetAreaLoad<br>
 (System.Collections.IList,System.Collections.IList,System.Collections.IList)<br>
 Description: Set (structural) floor area load<br>
@@ -476,12 +363,10 @@ Input: value --> Load value<br>
 Input: areaLoadType --> AreaLoadType<br>
 Output: value --> Load value<br>
 <br>
-<br>
 ### Hierarchy: Orchid.Elements.Parameter
 Description: Methods for parameters<br>
 <br>
-<br>
-<img src="nodeImg/Orchid.Revit.Elements.Parameter.AddProjectParameter.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.Elements.Parameter.AddProjectParameter.Small.png" border="1" /><br>
 Node: Orchid.Elements.Parameter.AddProjectParameter<br>
 (System.Collections.IList{System.String},System.String,System.String,System.Boolean,System.Collections.IList{Revit.Elements.Category})<br>
 Description: Add (create) project parameter by name. If the parameter exists in the project is the category binding being updated.<br>
@@ -491,8 +376,7 @@ Input: type --> Parameter Type<br>
 Input: group --> Parameter Group<br>
 Input: instance --> Is instance parameter, otherwise it's a type parameter<br>
 Input: category --> Category(ies) the parameter applies to, If no category is supplied, all possible categories are selected<br>
-<br>
-<img src="nodeImg/Orchid.Revit.Elements.Parameter.AddSharedParameter.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.Elements.Parameter.AddSharedParameter.Small.png" border="1" /><br>
 Node: Orchid.Elements.Parameter.AddSharedParameter<br>
 (System.Collections.IList{System.String},System.String,System.String,System.String,System.Boolean,System.Collections.IList{Revit.Elements.Category})<br>
 Description: Add (create) shared parameter by name in the project. If the parameter exists in the project is the category binding being updated.<br>
@@ -503,8 +387,7 @@ Input: type --> Parameter Type<br>
 Input: group --> Parameter Group<br>
 Input: instance --> Is instance parameter, otherwise it's a type parameter<br>
 Input: category --> Category(ies) the parameter applies to, If no category is supplied, all possible categories are selected<br>
-<br>
-<img src="nodeImg/Orchid.Revit.Elements.Parameter.ChangeCategory.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.Elements.Parameter.ChangeCategory.Small.png" border="1" /><br>
 Node: Orchid.Elements.Parameter.ChangeCategory<br>
 (System.Collections.IList{System.String},System.Boolean,System.Collections.IList{Revit.Elements.Category})<br>
 Description: Change category binding for parameter by name in the project<br>
@@ -512,20 +395,17 @@ Description: Change category binding for parameter by name in the project<br>
 Input: parameterName --> The name of the parameter to delete<br>
 Input: instance --> Is instance parameter, otherwise it's a type parameter<br>
 Input: category --> Category(ies) to change the parameter binding to<br>
-<br>
-<img src="nodeImg/Orchid.Revit.Elements.Parameter.DeleteParameter.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.Elements.Parameter.DeleteParameter.Small.png" border="1" /><br>
 Node: Orchid.Elements.Parameter.DeleteParameter<br>
 (System.Collections.IList{System.String})<br>
 Description: Delete parameter by name in the project<br>
 <br>
 Input: parameterName --> The name of the parameter to delete<br>
 <br>
-<br>
 ### Hierarchy: Orchid.Elements.SystemFamily
 Description: Methods for system families<br>
 <br>
-<br>
-<img src="nodeImg/Orchid.Revit.Elements.SystemFamily.SetCompoundLayerMaterial.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.Elements.SystemFamily.SetCompoundLayerMaterial.Small.png" border="1" /><br>
 Node: Orchid.Elements.SystemFamily.SetCompoundLayerMaterial<br>
 (System.Collections.IList,System.Collections.IList,System.Collections.IList)<br>
 Description: Sets the material by index at a specified compound layer in a system<br>
@@ -536,28 +416,24 @@ Input: material --> The material (dynamo type)<br>
 Input: index --> The index to set<br>
 Output: ElementType --> FamilyType<br>
 <br>
-<br>
 ### Hierarchy: Orchid.Elements.Boolean
 Description: Boolean methods for elements<br>
 <br>
-<br>
-<img src="nodeImg/Orchid.Revit.Elements.Boolean.Flipped.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.Elements.Boolean.Flipped.Small.png" border="1" /><br>
 Node: Orchid.Elements.Boolean.Flipped<br>
 (System.Collections.IList)<br>
 Description: Get the element flip condition, output as boolean<br>
 <br>
 Input: element --> List of elements<br>
 Output: bool --> List of booleans<br>
-<br>
-<img src="nodeImg/Orchid.Revit.Elements.Boolean.HandFlipped.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.Elements.Boolean.HandFlipped.Small.png" border="1" /><br>
 Node: Orchid.Elements.Boolean.HandFlipped<br>
 (System.Collections.IList)<br>
 Description: Get the element hand flip condition, output as boolean<br>
 <br>
 Input: element --> List of elements<br>
 Output: bool --> List of booleans<br>
-<br>
-<img src="nodeImg/Orchid.Revit.Elements.Boolean.FaceFlipped.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.Elements.Boolean.FaceFlipped.Small.png" border="1" /><br>
 Node: Orchid.Elements.Boolean.FaceFlipped<br>
 (System.Collections.IList)<br>
 Description: Get the element face flip condition, output as boolean<br>
@@ -565,12 +441,10 @@ Description: Get the element face flip condition, output as boolean<br>
 Input: element --> List of elements<br>
 Output: bool --> List of booleans<br>
 <br>
-<br>
 ### Hierarchy: Orchid.Elements.Element
 Description: Methods for elements<br>
 <br>
-<br>
-<img src="nodeImg/Orchid.Revit.Elements.Element.Flipped.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.Elements.Element.Flipped.Small.png" border="1" /><br>
 Node: Orchid.Elements.Element.Flipped<br>
 (System.Collections.IList)<br>
 Description: Get the element flip condition, output as element<br>
@@ -578,8 +452,7 @@ Description: Get the element flip condition, output as element<br>
 Input: element --> List of elements<br>
 Output: true --> List of flipped elements<br>
 Output: false --> List of not flipped elements<br>
-<br>
-<img src="nodeImg/Orchid.Revit.Elements.Element.HandFlipped.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.Elements.Element.HandFlipped.Small.png" border="1" /><br>
 Node: Orchid.Elements.Element.HandFlipped<br>
 (System.Collections.IList)<br>
 Description: Get the element hand flip condition, output as element<br>
@@ -587,8 +460,7 @@ Description: Get the element hand flip condition, output as element<br>
 Input: element --> List of elements<br>
 Output: true --> List of flipped elements<br>
 Output: false --> List of not flipped elements<br>
-<br>
-<img src="nodeImg/Orchid.Revit.Elements.Element.FaceFlipped.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.Elements.Element.FaceFlipped.Small.png" border="1" /><br>
 Node: Orchid.Elements.Element.FaceFlipped<br>
 (System.Collections.IList)<br>
 Description: Get the element face flip condition, output as element<br>
@@ -596,16 +468,14 @@ Description: Get the element face flip condition, output as element<br>
 Input: element --> List of elements<br>
 Output: true --> List of flipped elements<br>
 Output: false --> List of not flipped elements<br>
-<br>
-<img src="nodeImg/Orchid.Revit.Elements.Element.Delete.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.Elements.Element.Delete.Small.png" border="1" /><br>
 Node: Orchid.Elements.Element.Delete<br>
 (System.Collections.IList)<br>
 Description: Delete elements<br>
 <br>
 Input: element --> <br>
 Output: watch --> Add a watch node to verify the data processing<br>
-<br>
-<img src="nodeImg/Orchid.Revit.Elements.Element.MaterialDensity.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.Elements.Element.MaterialDensity.Small.png" border="1" /><br>
 Node: Orchid.Elements.Element.MaterialDensity<br>
 (System.Collections.IList)<br>
 Description: Get material density, return physical and thermal values in SI unit (kg/m3)<br>
@@ -614,8 +484,7 @@ Input: material --> <br>
 Output: physical --> Physical value<br>
 Output: thermal --> Thermal value<br>
 Output: name --> Name as string<br>
-<br>
-<img src="nodeImg/Orchid.Revit.Elements.Element.SetAnalyticalLocation.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.Elements.Element.SetAnalyticalLocation.Small.png" border="1" /><br>
 Node: Orchid.Elements.Element.SetAnalyticalLocation<br>
 (System.Collections.IList,System.String)<br>
 Description: Set (structural) element analytical location<br>
@@ -625,19 +494,19 @@ Input: location --> Element analytical location<br>
 Output: Element --> Analytical floor element<br>
 <br>
 <br>
+# Orchid FamilyDocument  
+  
 ### Hierarchy: Orchid.FamilyDocument.Document
 Description: Families methods for family documents<br>
 <br>
-<br>
-<img src="nodeImg/Orchid.Revit.FamilyDocument.Document.LoadFamily.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.FamilyDocument.Document.LoadFamily.Small.png" border="1" /><br>
 Node: Orchid.FamilyDocument.Document.LoadFamily<br>
 (System.Collections.IList{Autodesk.DB.Document})<br>
 Description: Load family by file name, same core process as File.LoadFamily<br>
 <br>
 Input: familyDocument --> Family document (rfa) as Autodesk.DB.Document<br>
 Output: Document --> Family document (rfa) as Autodesk.DB.Document<br>
-<br>
-<img src="nodeImg/Orchid.Revit.FamilyDocument.Document.AddLookupTable.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.FamilyDocument.Document.AddLookupTable.Small.png" border="1" /><br>
 Node: Orchid.FamilyDocument.Document.AddLookupTable<br>
 (System.Collections.IList{Autodesk.DB.Document},System.String)<br>
 Description: Load lookup file by name<br>
@@ -645,8 +514,7 @@ Description: Load lookup file by name<br>
 Input: familyDocument --> Family document (rfa) as Autodesk.DB.Document<br>
 Input: file --> Lookup file (path) to load.<br>
 Output: Document --> Family document (rfa) as Autodesk.DB.Document<br>
-<br>
-<img src="nodeImg/Orchid.Revit.FamilyDocument.Document.GetCategory.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.FamilyDocument.Document.GetCategory.Small.png" border="1" /><br>
 Node: Orchid.FamilyDocument.Document.GetCategory<br>
 (System.Collections.IList{Autodesk.DB.Document})<br>
 Description: Get the family document category.<br>
@@ -654,8 +522,7 @@ Description: Get the family document category.<br>
 Input: familyDocument --> Family document (rfa) as Autodesk.DB.Document<br>
 Output: Document --> Family document (rfa) as Autodesk.DB.Document<br>
 Output: Category --> Gategory<br>
-<br>
-<img src="nodeImg/Orchid.Revit.FamilyDocument.Document.SetCategory.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.FamilyDocument.Document.SetCategory.Small.png" border="1" /><br>
 Node: Orchid.FamilyDocument.Document.SetCategory<br>
 (System.Collections.IList{Autodesk.DB.Document},System.Collections.IList)<br>
 Description: Set the family document category.<br>
@@ -664,12 +531,10 @@ Input: familyDocument --> Family document (rfa) as Autodesk.DB.Document<br>
 Input: category --> Gategory as string<br>
 Output: Document --> Family document (rfa) as Autodesk.DB.Document<br>
 <br>
-<br>
 ### Hierarchy: Orchid.FamilyDocument.Family
 Description: Families methods for families<br>
 <br>
-<br>
-<img src="nodeImg/Orchid.Revit.FamilyDocument.Family.GetNested.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.FamilyDocument.Family.GetNested.Small.png" border="1" /><br>
 Node: Orchid.FamilyDocument.Family.GetNested<br>
 (System.Collections.IList{Autodesk.DB.Document})<br>
 Description: Get nested family in the familyDocument<br>
@@ -678,26 +543,22 @@ Input: familyDocument --> Family document (rfa) as Autodesk.DB.Document<br>
 Output: Document --> Family document (rfa) as Autodesk.DB.Document<br>
 Output: Family --> Autodesk.DB.Family<br>
 <br>
-<br>
 ### Hierarchy: Orchid.FamilyDocument.FamilyType
 Description: Families methods for family types<br>
 <br>
-<br>
-<img src="nodeImg/Orchid.Revit.FamilyDocument.FamilyType.Current.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.FamilyDocument.FamilyType.Current.Small.png" border="1" /><br>
 Node: Orchid.FamilyDocument.FamilyType.Current<br>
 Description: Get the current family type<br>
 <br>
 Output: FamilyType --> Autodesk.DB.FamilyType<br>
-<br>
-<img src="nodeImg/Orchid.Revit.FamilyDocument.FamilyType.Name.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.FamilyDocument.FamilyType.Name.Small.png" border="1" /><br>
 Node: Orchid.FamilyDocument.FamilyType.Name<br>
 (Autodesk.DB.FamilyType)<br>
 Description: Get the family type name<br>
 <br>
 Input: familyType --> The name of the family type<br>
 Output: string --> string<br>
-<br>
-<img src="nodeImg/Orchid.Revit.FamilyDocument.FamilyType.All.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.FamilyDocument.FamilyType.All.Small.png" border="1" /><br>
 Node: Orchid.FamilyDocument.FamilyType.All<br>
 (System.Collections.IList{Autodesk.DB.Document})<br>
 Description: Get all family types<br>
@@ -705,8 +566,7 @@ Description: Get all family types<br>
 Input: familyDocument --> Family document (rfa) as Autodesk.DB.Document<br>
 Output: Document --> Family document (rfa) as Autodesk.DB.Document<br>
 Output: FamilyType --> List of family type<br>
-<br>
-<img src="nodeImg/Orchid.Revit.FamilyDocument.FamilyType.Create.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.FamilyDocument.FamilyType.Create.Small.png" border="1" /><br>
 Node: Orchid.FamilyDocument.FamilyType.Create<br>
 (System.Collections.IList{Autodesk.DB.Document},System.Collections.IList{System.String})<br>
 Description: Create family type by name. If no input to name is provided,<br>
@@ -715,8 +575,7 @@ then a default family type will be created named as the familyDocument.<br>
 Input: familyDocument --> Family document (rfa) as Autodesk.DB.Document<br>
 Input: name --> The family type name<br>
 Output: Document --> Family document (rfa) as Autodesk.DB.Document<br>
-<br>
-<img src="nodeImg/Orchid.Revit.FamilyDocument.FamilyType.Rename.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.FamilyDocument.FamilyType.Rename.Small.png" border="1" /><br>
 Node: Orchid.FamilyDocument.FamilyType.Rename<br>
 (System.Collections.IList{Autodesk.DB.Document},System.Collections.IList{System.String},System.Collections.IList{System.String})<br>
 Description: Rename family type by name<br>
@@ -725,8 +584,7 @@ Input: familyDocument --> Family document (rfa) as Autodesk.DB.Document<br>
 Input: sourceName --> The name of the source family type<br>
 Input: targetName --> The name of the target family type<br>
 Output: Document --> Family document (rfa) as Autodesk.DB.Document<br>
-<br>
-<img src="nodeImg/Orchid.Revit.FamilyDocument.FamilyType.Delete.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.FamilyDocument.FamilyType.Delete.Small.png" border="1" /><br>
 Node: Orchid.FamilyDocument.FamilyType.Delete<br>
 (System.Collections.IList{Autodesk.DB.Document},System.Collections.IList{System.String})<br>
 Description: Delete family type by name<br>
@@ -734,8 +592,7 @@ Description: Delete family type by name<br>
 Input: familyDocument --> Family document (rfa) as Autodesk.DB.Document<br>
 Input: familyType --> The name of the family type to delete<br>
 Output: Document --> Family document (rfa) as Autodesk.DB.Document<br>
-<br>
-<img src="nodeImg/Orchid.Revit.FamilyDocument.FamilyType.GetNested.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.FamilyDocument.FamilyType.GetNested.Small.png" border="1" /><br>
 Node: Orchid.FamilyDocument.FamilyType.GetNested<br>
 (System.Collections.IList{Autodesk.DB.Document})<br>
 Description: Get nested family in the familyDocument<br>
@@ -744,12 +601,10 @@ Input: familyDocument --> Family document (rfa) as Autodesk.DB.Document<br>
 Output: Document --> Family document (rfa) as Autodesk.DB.Document<br>
 Output: FamilyType --> Autodesk.DB.FamilySymbol<br>
 <br>
-<br>
 ### Hierarchy: Orchid.FamilyDocument.Formula
 Description: Families methods for formulas<br>
 <br>
-<br>
-<img src="nodeImg/Orchid.Revit.FamilyDocument.Formula.GetValue.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.FamilyDocument.Formula.GetValue.Small.png" border="1" /><br>
 Node: Orchid.FamilyDocument.Formula.GetValue<br>
 (System.Collections.IList{Autodesk.DB.Document},System.Collections.IList{System.String})<br>
 Description: Get family formula value by parameter name<br>
@@ -758,8 +613,7 @@ Input: familyDocument --> Family document (rfa) as Autodesk.DB.Document<br>
 Input: parameterName --> The name of the parameter to get<br>
 Output: Document --> Family document (rfa) as Autodesk.DB.Document<br>
 Output: formula --> Formula as string<br>
-<br>
-<img src="nodeImg/Orchid.Revit.FamilyDocument.Formula.SetValue.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.FamilyDocument.Formula.SetValue.Small.png" border="1" /><br>
 Node: Orchid.FamilyDocument.Formula.SetValue<br>
 (System.Collections.IList{Autodesk.DB.Document},System.Collections.IList{System.String},System.Collections.IList{System.Object})<br>
 Description: Set family formula value by parameter name. Please notice a default type must exist!<br>
@@ -768,8 +622,7 @@ Input: familyDocument --> Family document (rfa) as Autodesk.DB.Document<br>
 Input: parameterName --> The name of the parameter to set<br>
 Input: value --> The value<br>
 Output: Document --> Family document (rfa) as Autodesk.DB.Document<br>
-<br>
-<img src="nodeImg/Orchid.Revit.FamilyDocument.Formula.Remove.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.FamilyDocument.Formula.Remove.Small.png" border="1" /><br>
 Node: Orchid.FamilyDocument.Formula.Remove<br>
 (System.Collections.IList{Autodesk.DB.Document},System.Collections.IList{System.String})<br>
 Description: Remove family formula value by name<br>
@@ -778,12 +631,10 @@ Input: familyDocument --> Family document (rfa) as Autodesk.DB.Document<br>
 Input: parameterName --> The name of the parameter to remove formula<br>
 Output: Document --> Family document (rfa) as Autodesk.DB.Document<br>
 <br>
-<br>
 ### Hierarchy: Orchid.FamilyDocument.Parameter
 Description: Families methods for parameters<br>
 <br>
-<br>
-<img src="nodeImg/Orchid.Revit.FamilyDocument.Parameter.Parameters.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.FamilyDocument.Parameter.Parameters.Small.png" border="1" /><br>
 Node: Orchid.FamilyDocument.Parameter.Parameters<br>
 (System.Collections.IList{Autodesk.DB.Document})<br>
 Description: Obtain all of the Parameters from the family document, sorted by Name.<br>
@@ -791,8 +642,7 @@ Description: Obtain all of the Parameters from the family document, sorted by Na
 Input: familyDocument --> Family document (rfa) as Autodesk.DB.Document<br>
 Output: Document --> Family document (rfa) as Autodesk.DB.Document<br>
 Output: Parameter --> Parameter<br>
-<br>
-<img src="nodeImg/Orchid.Revit.FamilyDocument.Parameter.AddParameter.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.FamilyDocument.Parameter.AddParameter.Small.png" border="1" /><br>
 Node: Orchid.FamilyDocument.Parameter.AddParameter<br>
 (System.Collections.IList{Autodesk.DB.Document},System.Collections.IList{System.String},System.String,System.String,System.String,System.Boolean,System.Boolean)<br>
 Description: Add (create) parameter by name<br>
@@ -805,8 +655,7 @@ Input: tooltip --> Tooltip for the parameter<br>
 Input: instance --> Is instance parameter, otherwise it's a type parameter<br>
 Input: reporting --> Is reporting parameter. Is only available to Length and Angle parameters!<br>
 Output: Document --> Family document (rfa) as Autodesk.DB.Document<br>
-<br>
-<img src="nodeImg/Orchid.Revit.FamilyDocument.Parameter.AddParameter.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.FamilyDocument.Parameter.AddParameter.Small.png" border="1" /><br>
 Node: Orchid.FamilyDocument.Parameter.AddParameter<br>
 (System.Collections.IList{Autodesk.DB.Document},System.Collections.IList{System.String},Revit.Elements.Category,System.String,System.String,System.Boolean,System.Boolean)<br>
 Description: Add (create) parameter by name<br>
@@ -819,8 +668,7 @@ Input: tooltip --> Tooltip for the parameter<br>
 Input: instance --> Is instance parameter, otherwise it's a type parameter<br>
 Input: reporting --> Is reporting parameter. Is only available to Length and Angle parameters!<br>
 Output: Document --> Family document (rfa) as Autodesk.DB.Document<br>
-<br>
-<img src="nodeImg/Orchid.Revit.FamilyDocument.Parameter.AddSharedParameter.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.FamilyDocument.Parameter.AddSharedParameter.Small.png" border="1" /><br>
 Node: Orchid.FamilyDocument.Parameter.AddSharedParameter<br>
 (System.Collections.IList{Autodesk.DB.Document},System.Collections.IList{System.String},System.String,System.String,System.String,System.String,System.Boolean,System.Boolean)<br>
 Description: Add (create) shared parameter by name<br>
@@ -834,8 +682,7 @@ Input: tooltip --> Tooltip for the parameter<br>
 Input: instance --> Is instance parameter, otherwise it's a type parameter<br>
 Input: reporting --> Is reporting parameter. Is only available to Length and Angle parameters!<br>
 Output: Document --> Family document (rfa) as Autodesk.DB.Document<br>
-<br>
-<img src="nodeImg/Orchid.Revit.FamilyDocument.Parameter.GetValue.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.FamilyDocument.Parameter.GetValue.Small.png" border="1" /><br>
 Node: Orchid.FamilyDocument.Parameter.GetValue<br>
 (System.Collections.IList{Autodesk.DB.Document},System.Collections.IList{System.String},System.Collections.IList{System.String})<br>
 Description: Get family parameter value by parameter name<br>
@@ -846,8 +693,7 @@ Input: parameterName --> The name of the parameter to get<br>
 Output: Document --> Family document (rfa) as Autodesk.DB.Document<br>
 Output: valueByType --> Value by familyType<br>
 Output: valueByParameter --> Value by parameterName<br>
-<br>
-<img src="nodeImg/Orchid.Revit.FamilyDocument.Parameter.SetValue.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.FamilyDocument.Parameter.SetValue.Small.png" border="1" /><br>
 Node: Orchid.FamilyDocument.Parameter.SetValue<br>
 (System.Collections.IList{Autodesk.DB.Document},System.Collections.IList{System.String},System.Collections.IList{System.String},System.Collections.IList)<br>
 Description: Set family parameter value by parameter name. Please notice a default type must exist!<br>
@@ -857,8 +703,7 @@ Input: familyType --> The name of the family type<br>
 Input: parameterName --> The name of the parameter to set<br>
 Input: value --> The value to set<br>
 Output: Document --> Family document (rfa) as Autodesk.DB.Document<br>
-<br>
-<img src="nodeImg/Orchid.Revit.FamilyDocument.Parameter.Rename.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.FamilyDocument.Parameter.Rename.Small.png" border="1" /><br>
 Node: Orchid.FamilyDocument.Parameter.Rename<br>
 (System.Collections.IList{Autodesk.DB.Document},System.Collections.IList{System.String},System.Collections.IList{System.String})<br>
 Description: Rename family parameter by parameter name<br>
@@ -867,8 +712,7 @@ Input: familyDocument --> Family document (rfa) as Autodesk.DB.Document<br>
 Input: sourceName --> The name of the source parameter<br>
 Input: targetName --> The name of the target parameter<br>
 Output: Document --> Family document (rfa) as Autodesk.DB.Document<br>
-<br>
-<img src="nodeImg/Orchid.Revit.FamilyDocument.Parameter.Delete.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.FamilyDocument.Parameter.Delete.Small.png" border="1" /><br>
 Node: Orchid.FamilyDocument.Parameter.Delete<br>
 (System.Collections.IList{Autodesk.DB.Document},System.Collections.IList{System.String})<br>
 Description: Delete family parameter by parameter name<br>
@@ -876,8 +720,7 @@ Description: Delete family parameter by parameter name<br>
 Input: familyDocument --> Family document (rfa) as Autodesk.DB.Document<br>
 Input: parameterName --> The name of the parameter to delete<br>
 Output: Document --> Family document (rfa) as Autodesk.DB.Document<br>
-<br>
-<img src="nodeImg/Orchid.Revit.FamilyDocument.Parameter.IsReporting.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.FamilyDocument.Parameter.IsReporting.Small.png" border="1" /><br>
 Node: Orchid.FamilyDocument.Parameter.IsReporting<br>
 (System.Collections.IList{Autodesk.DB.Document},System.Collections.IList{System.String})<br>
 Description: Verify if parameter is a reporting parameter<br>
@@ -885,8 +728,7 @@ Description: Verify if parameter is a reporting parameter<br>
 Input: familyDocument --> Family document (rfa) as Autodesk.DB.Document<br>
 Input: parameterName --> The name of the parameter to verify<br>
 Output: bool --> List of booleans<br>
-<br>
-<img src="nodeImg/Orchid.Revit.FamilyDocument.Parameter.Associate.Small.png" /> <br>
+<img src="nodeImg/Orchid.Revit.FamilyDocument.Parameter.Associate.Small.png" border="1" /><br>
 Node: Orchid.FamilyDocument.Parameter.Associate<br>
 (System.Collections.IList{Autodesk.DB.Document},System.Collections.IList{Revit.Elements.Element},System.Collections.IList,System.Collections.IList)<br>
 Description: Associate document parameter with nested family parameter<br>
@@ -896,3 +738,74 @@ Input: familyType --> Nested element (family type) in the familyDocument<br>
 Input: documentParameter --> The name of the familyDocument parameter to be associated<br>
 Input: familyParameter --> The name of the nested element parameter to be associated<br>
 Output: Document --> Family document (rfa) as Autodesk.DB.Document<br>
+<br>
+<br>
+# Orchid Applications  
+  
+### Hierarchy: Orchid.Applications.Sigma
+Description: Sigma methods<br>
+<br>
+<img src="nodeImg/Orchid.Generic.Applications.Sigma.Document.Small.png" border="1" /><br>
+Node: Orchid.Applications.Sigma.Document<br>
+(System.String)<br>
+Description: Open Sigma Estimate project file or create a new empty Sigma document <br>
+<br>
+Input: filePath and Filename for Sigma Estimate document (file) including extension!, default will create a new empty Sigma document<br>
+Output: documentSigma Estimate document<br>
+<br>
+<img src="nodeImg/Orchid.Generic.Applications.Sigma.SetData.Small.png" border="1" /><br>
+Node: Orchid.Applications.Sigma.SetData<br>
+(System.Object,System.Collections.IList,System.Boolean,System.Collections.IList)<br>
+Description: Set Revit data in Sigma Estimate project<br>
+<br>
+Input: documentSigma Estimate document, default is the active Sigma project<br>
+Input: branchRootBranch root where data should be written (or None)<br>
+Input: clearingCleaning sub component(s)<br>
+Input: componentData from (Sigma) Component node<br>
+Output: watchAdd a watch node to verify the data processing<br>
+<br>
+<img src="nodeImg/Orchid.Generic.Applications.Sigma.Clearing.Small.png" border="1" /><br>
+Node: Orchid.Applications.Sigma.Clearing<br>
+(System.Object,System.Collections.IList)<br>
+Description: Clear a branch in Sigma Estimate for sub component<br>
+<br>
+Input: documentSigma Estimate document, default is the active Sigma project<br>
+Input: branchBranch where sub component is going to be cleaned<br>
+Output: watchAdd a watch node to verify the data processing<br>
+<br>
+<img src="nodeImg/Orchid.Generic.Applications.Sigma.Delete.Small.png" border="1" /><br>
+Node: Orchid.Applications.Sigma.Delete<br>
+(System.Object,System.Collections.IList)<br>
+Description: Delete a branch in Sigma Estimate<br>
+<br>
+Input: documentSigma Estimate document, default is the active Sigma project<br>
+Input: branchBranch to be deleted<br>
+Output: watchAdd a watch node to verify the data processing<br>
+<br>
+<img src="nodeImg/Orchid.Revit.Applications.Sigma.Component.Small.png" border="1" /><br>
+Node: Orchid.Applications.Sigma.Component<br>
+(System.Collections.IList,System.Collections.IList,System.String,System.String,System.String,System.Double,System.Boolean)<br>
+Description: Create Sigma Estimate component data<br>
+<br>
+Input: componentTree --> List containing the structure as strings {"number","text"}\nAt least one 'level' is needed!<br>
+Input: element --> Element(s)<br>
+Input: parameterName --> Property identity field for Sigma<br>
+Input: revitUnit --> Element quantity (Pcs, Length, Area, Volume)<br>
+Input: sigmaUnit --> Unit identifier for Sigma<br>
+Input: sigmaRegulation --> Regulation for the Sigma Component<br>
+Input: instance --> Component as instances or summarized/nTrue select Data to be Instances, False select Data to be summarized<br>
+Output: component --> Component<br>
+<br>
+<img src="nodeImg/Orchid.Generic.Applications.Sigma.ComponentByQuantity.Small.png" border="1" /><br>
+Node: Orchid.Applications.Sigma.ComponentByQuantity<br>
+(System.Collections.IList,System.Collections.IList,System.String,System.Double,System.String,System.Double,System.Boolean)<br>
+Description: Create Sigma Estimate component data by quantity<br>
+<br>
+Input: componentTreeList containing the structure as strings {"number","text"}\nAt least one 'level' is needed!<br>
+Input: elementElement(s)<br>
+Input: parameterNameProperty identity field for Sigma<br>
+Input: quantityQuantity as numeric value<br>
+Input: sigmaUnitUnit identifier for Sigma<br>
+Input: sigmaRegulationRegulation for the Sigma Component<br>
+Input: instanceComponent as instances or summarized/nTrue select Data to be Instances, False select Data to be summarized<br>
+Output: componentComponent<br>
