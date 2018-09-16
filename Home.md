@@ -4,14 +4,14 @@
 Description: Sigma methods
   
   
-<img src="nodeImg/Orchid.Generic.Applications.Sigma.Document.Small.png" />
+<img src="nodeImg/Orchid.Generic.Applications.Sigma.Document.Small.png" /></br>
 Node: Orchid.Applications.Sigma.Document
 (System.String)
 Description: Open Sigma Estimate project file or create a new empty Sigma document
-  
+</br>
 Input: filePath and Filename for Sigma Estimate document (file) including extension!, default will create a new empty Sigma document  
 Output: documentSigma Estimate document  
-  
+</br>
 <img src="nodeImg/Orchid.Generic.Applications.Sigma.SetData.Small.png" />   
 Node: Orchid.Applications.Sigma.SetData  
 (System.Object,System.Collections.IList,System.Boolean,System.Collections.IList)  
