@@ -1,5 +1,3 @@
-# Orchid Core  
-  
 ### Hierarchy: Orchid.Core.Directory
 **Description:** Directory methods for core processes<br>
 <br>
