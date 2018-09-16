@@ -1,315 +1,296 @@
-# Orchid Core
-
+# Orchid Core  
+  
 ### Hierarchy: Orchid.Core.Directory
-Description: Directory methods for core processes<br>
+**Description:** Directory methods for core processes<br>
 <br>
-<br>
-<img src="nodeImg/Orchid.Generic.Core.Directory.ContentsAll.Small.png" /> <br>
-Node: Orchid.Core.Directory.ContentsAll<br>
+<img src="nodeImg/Orchid.Generic.Core.Directory.ContentsAll.Small.png" border="1" /><br>
+**Node:** Orchid.Core.Directory.ContentsAll<br>
 (System.String,System.String,System.Boolean)<br>
-Description: Get the files in a directory and its subdirectories. Does not<br>
+**Description:** Get the files in a directory and its subdirectories. Does not<br>
 include hidden or readonly files (and thereby system files).<br>
 Use string for extension type or * for all filetypes!<br>
 <br>
-Input: directoryDirectory to get contents of<br>
-Input: searchStringSearch string used to filter results<br>
-Input: deepSearchSearch option used to search in all subfolders<br>
-Output: fileFile<br>
-<br>
+**Input:** directoryDirectory to get contents of<br>
+**Input:** searchStringSearch string used to filter results<br>
+**Input:** deepSearchSearch option used to search in all subfolders<br>
+**Output:** file --> File<br>
 <br>
 ### Hierarchy: Orchid.Core.Document
-Description: Document methods<br>
+**Description:** Document methods<br>
 <br>
+<img src="nodeImg/Orchid.Revit.Core.Document.Current.Small.png" border="1" /><br>
+**Node:** Orchid.Core.Document.Current<br>
+**Description:** Get current document<br>
 <br>
-<img src="nodeImg/Orchid.Revit.Core.Document.Current.Small.png" /> <br>
-Node: Orchid.Core.Document.Current<br>
-Description: Get current document<br>
+**Output:** Document --> Autodesk.DB.Document<br>
 <br>
-Output: Document --> Autodesk.DB.Document<br>
-<br>
-<br>
-<img src="nodeImg/Orchid.Revit.Core.Document.Name.Small.png" /> <br>
-Node: Orchid.Core.Document.Name<br>
+<img src="nodeImg/Orchid.Revit.Core.Document.Name.Small.png" border="1" /><br>
+**Node:** Orchid.Core.Document.Name<br>
 (Autodesk.DB.Document)<br>
-Description: Get the current document name<br>
+**Description:** Get the current document name<br>
 <br>
-Input: document --> The name of the document<br>
-Output: string --> string<br>
+**Input:** document --> The name of the document<br>
+**Output:** string --> string<br>
 <br>
-<img src="nodeImg/Orchid.Revit.Core.Document.BackgroundOpen.Small.png" /> <br>
-Node: Orchid.Core.Document.BackgroundOpen<br>
+<img src="nodeImg/Orchid.Revit.Core.Document.BackgroundOpen.Small.png" border="1" /><br>
+**Node:** Orchid.Core.Document.BackgroundOpen<br>
 (System.String)<br>
-Description: Open documents in background<br>
+**Description:** Open documents in background<br>
 <br>
-Input: file --> File (path) to open in the background<br>
-Output: Document --> Autodesk.DB.Document<br>
+**Input:** file --> File (path) to open in the background<br>
+**Output:** Document --> Autodesk.DB.Document<br>
 <br>
-<br>
-<img src="nodeImg/Orchid.Revit.Core.Document.Save.Small.png" /> <br>
-Node: Orchid.Core.Document.Save<br>
+<img src="nodeImg/Orchid.Revit.Core.Document.Save.Small.png" border="1" /><br>
+**Node:** Orchid.Core.Document.Save<br>
 (Autodesk.DB.Document)<br>
-Description: Save document<br>
+**Description:** Save document<br>
 <br>
-Input: document --> Autodesk.DB.Document<br>
-Output: Document --> Autodesk.DB.Document<br>
+**Input:** document --> Autodesk.DB.Document<br>
+**Output:** Document --> Autodesk.DB.Document<br>
 <br>
-<br>
-<img src="nodeImg/Orchid.Revit.Core.Document.SaveAs.Small.png" /> <br>
-Node: Orchid.Core.Document.SaveAs<br>
+<img src="nodeImg/Orchid.Revit.Core.Document.SaveAs.Small.png" border="1" /><br>
+**Node:** Orchid.Core.Document.SaveAs<br>
 (Autodesk.DB.Document,System.String)<br>
-Description: SaveAs document<br>
+**Description:** SaveAs document<br>
 <br>
-Input: document --> Autodesk.DB.Document<br>
-Input: name --> Name for the document incl. path<br>
-Output: Document --> Autodesk.DB.Document<br>
+**Input:** document --> Autodesk.DB.Document<br>
+**Input:** name --> Name for the document incl. path<br>
+**Output:** Document --> Autodesk.DB.Document<br>
 <br>
-<br>
-<img src="nodeImg/Orchid.Revit.Core.Document.Close.Small.png" /> <br>
-Node: Orchid.Core.Document.Close<br>
+<img src="nodeImg/Orchid.Revit.Core.Document.Close.Small.png" border="1" /><br>
+**Node:** Orchid.Core.Document.Close<br>
 (Autodesk.DB.Document,System.Boolean)<br>
-Description: Close document<br>
+**Description:** Close document<br>
 <br>
-Input: document --> Autodesk.DB.Document<br>
-Input: save --> Save opened document?<br>
-Output: watch --> Add a watch node to verify the data processing<br>
+**Input:** document --> Autodesk.DB.Document<br>
+**Input:** save --> Save opened document?<br>
+**Output:** watch --> Add a watch node to verify the data processing<br>
 <br>
-<br>
-<img src="nodeImg/Orchid.Revit.Core.Document.ImportImage.Small.png" /> <br>
-Node: Orchid.Core.Document.ImportImage<br>
+<img src="nodeImg/Orchid.Revit.Core.Document.ImportImage.Small.png" border="1" /><br>
+**Node:** Orchid.Core.Document.ImportImage<br>
 (System.String)<br>
-Description: Import Image into document<br>
+**Description:** Import Image into document<br>
 <br>
-Input: path --> Image path including file name and extension<br>
-Output: ImageType --> ImageType<br>
-<br>
+**Input:** path --> Image path including file name and extension<br>
+**Output:** ImageType --> ImageType<br>
 <br>
 ### Hierarchy: Orchid.Core.File
-Description: File methods for core processes<br>
+**Description:** File methods for core processes<br>
 <br>
-<br>
-<img src="nodeImg/Orchid.Revit.Core.File.NewProject.Small.png" /> <br>
-Node: Orchid.Core.File.NewProject<br>
+<img src="nodeImg/Orchid.Revit.Core.File.NewProject.Small.png" border="1" /><br>
+**Node:** Orchid.Core.File.NewProject<br>
 (System.Collections.IList{System.String},System.Collections.IList{System.String})<br>
-Description: Create new project by name<br>
+**Description:** Create new project by name<br>
 <br>
-Input: file --> File(s), must be new project file name(s) incl. path<br>
-Input: template --> Template(s) incl. path<br>
-Output: watch --> Add a watch node to verify the data processing<br>
+**Input:** file --> File(s), must be new project file name(s) incl. path<br>
+**Input:** template --> Template(s) incl. path<br>
+**Output:** watch --> Add a watch node to verify the data processing<br>
 <br>
-<img src="nodeImg/Orchid.Revit.Core.File.SaveFamily.Small.png" /> <br>
-Node: Orchid.Core.File.SaveFamily<br>
+<img src="nodeImg/Orchid.Revit.Core.File.SaveFamily.Small.png" border="1" /><br>
+**Node:** Orchid.Core.File.SaveFamily<br>
 (System.String,System.Collections.IList{Revit.Elements.Family},System.Boolean,System.Boolean)<br>
-Description: Save family by name<br>
+**Description:** Save family by name<br>
 <br>
-Input: path --> Path to save files(s)<br>
-Input: family --> Family to be saved<br>
-Input: subfolder --> Create subfolder by category?<br>
-Input: overwrite --> Overwrite existing families?<br>
-Output: watch --> Add a watch node to verify the data processing<br>
+**Input:** path --> Path to save files(s)<br>
+**Input:** family --> Family to be saved<br>
+**Input:** subfolder --> Create subfolder by category?<br>
+**Input:** overwrite --> Overwrite existing families?<br>
+**Output:** watch --> Add a watch node to verify the data processing<br>
 <br>
-<img src="nodeImg/Orchid.Revit.Core.File.LoadFamily.Small.png" /> <br>
-Node: Orchid.Core.File.LoadFamily<br>
+<img src="nodeImg/Orchid.Revit.Core.File.LoadFamily.Small.png" border="1" /><br>
+**Node:** Orchid.Core.File.LoadFamily<br>
 (System.Collections.IList{System.String})<br>
-Description: Load family by file name, same core process as FamilyDocument.LoadFamily<br>
+**Description:** Load family by file name, same core process as FamilyDocument.LoadFamily<br>
 <br>
-Input: family --> Path to the family file(s)<br>
-Output: Family --> Family<br>
+**Input:** family --> Path to the family file(s)<br>
+**Output:** Family --> Family<br>
 <br>
-<img src="nodeImg/Orchid.Revit.Core.File.LoadFamily.Small.png" /> <br>
-Node: Orchid.Core.File.LoadFamily<br>
+<img src="nodeImg/Orchid.Revit.Core.File.LoadFamily.Small.png" border="1" /><br>
+**Node:** Orchid.Core.File.LoadFamily<br>
 (System.Collections.IList{System.String},System.Collections.IList{System.String})<br>
-Description: Open document and load family by path, existing families will be overwritten,<br>
+**Description:** Open document and load family by path, existing families will be overwritten,<br>
 and families is upgraded if needed. Documents will be saved and closed.<br>
 <br>
-Input: document --> Path to the documents file(s)<br>
-Input: family --> Path to the family file(s)<br>
-Output: Family --> Family<br>
+**Input:** document --> Path to the documents file(s)<br>
+**Input:** family --> Path to the family file(s)<br>
+**Output:** Family --> Family<br>
 <br>
-<br>
-<img src="nodeImg/Orchid.Generic.Core.File.Rename.Small.png" /> <br>
-Node: Orchid.Core.File.Rename<br>
+<img src="nodeImg/Orchid.Generic.Core.File.Rename.Small.png" border="1" /><br>
+**Node:** Orchid.Core.File.Rename<br>
 (System.String,System.String,System.Collections.IList{System.String},System.Collections.IList{System.String})<br>
-Description: Rename file<br>
+**Description:** Rename file<br>
 <br>
-Input: directoryThe directory path as string<br>
-Input: extensionThe file extension<br>
-Input: sourceNameThe name of the source file<br>
-Input: targetNameThe name of the target file<br>
-Output: fileFile<br>
-<br>
+**Input:** directoryThe directory path as string<br>
+**Input:** extensionThe file extension<br>
+**Input:** sourceNameThe name of the source file<br>
+**Input:** targetNameThe name of the target file<br>
+**Output:** fileFile<br>
 <br>
 ### Hierarchy: Orchid.Core.List
-Description: List methods for core processes<br>
+**Description:** List methods for core processes<br>
 <br>
-<br>
-<img src="nodeImg/Orchid.Generic.Core.List.Clean.Small.png" /> <br>
-Node: Orchid.Core.List.Clean<br>
+<img src="nodeImg/Orchid.Generic.Core.List.Clean.Small.png" border="1" /><br>
+**Node:** Orchid.Core.List.Clean<br>
 (System.Collections.IList,System.Collections.IList)<br>
-Description: Clean nD list<br>
+**Description:** Clean nD list<br>
 <br>
-Input: listList<br>
-Input: searchForItem(s) to search for<br>
-Output: listList<br>
-<br>
-<img src="nodeImg/Orchid.Generic.Core.List.Replace.Small.png" /> <br>
-Node: Orchid.Core.List.Replace<br>
+**Input:** listList<br>
+**Input:** searchForItem(s) to search for<br>
+**Output:** listList<br>
+<img src="nodeImg/Orchid.Generic.Core.List.Replace.Small.png" border="1" /><br>
+**Node:** Orchid.Core.List.Replace<br>
 (System.Collections.IList,System.Collections.IList,System.Object)<br>
-Description: Replace item in nD list<br>
+**Description:** Replace item in nD list<br>
 <br>
-Input: listList<br>
-Input: searchForItem(s) to search for<br>
-Input: replaceWithReplacement value<br>
-Output: listList<br>
+**Input:** listList<br>
+**Input:** searchForItem(s) to search for<br>
+**Input:** replaceWithReplacement value<br>
+**Output:** listList<br>
 <br>
-<img src="nodeImg/Orchid.Generic.Core.List.Sort.Small.png" /> <br>
-Node: Orchid.Core.List.Sort<br>
+<img src="nodeImg/Orchid.Generic.Core.List.Sort.Small.png" border="1" /><br>
+**Node:** Orchid.Core.List.Sort<br>
 (System.Collections.IList,System.Boolean)<br>
-Description: Sort elements using the PC 'locale'. Sort elements recursively preserving elements types and elements structure.<br>
+**Description:** Sort elements using the PC 'locale'. Sort elements recursively preserving elements types and elements structure.<br>
 <br>
-Input: listList of values<br>
-Input: descendingReturn the list in descending order?<br>
-Output: listList<br>
+**Input:** listList of values<br>
+**Input:** descendingReturn the list in descending order?<br>
+**Output:** listList<br>
 <br>
-<img src="nodeImg/Orchid.Generic.Core.List.SortNatural.Small.png" /> <br>
-Node: Orchid.Core.List.SortNatural<br>
+<img src="nodeImg/Orchid.Generic.Core.List.SortNatural.Small.png" border="1" /><br>
+**Node:** Orchid.Core.List.SortNatural<br>
 (System.Collections.IList,System.Boolean)<br>
-Description: Sort elements using the PC 'locale'. Sort elements recursively<br>
+**Description:** Sort elements using the PC 'locale'. Sort elements recursively<br>
 preserving elements types and elements structure.Sort elements in natural<br>
 sort order by splitting digits from string and add leading zeros.<br>
 http://en.wikipedia.org/wiki/Natural_sort_order<br>
 <br>
-Input: listlist of values<br>
-Input: descendingReturn the list in descending order?<br>
-Output: listList<br>
+**Input:** listlist of values<br>
+**Input:** descendingReturn the list in descending order?<br>
+**Output:** listList<br>
 <br>
-<img src="nodeImg/Orchid.Generic.Core.List.SortGroupByKey.Small.png" /> <br>
-Node: Orchid.Core.List.SortGroupByKey<br>
+<img src="nodeImg/Orchid.Generic.Core.List.SortGroupByKey.Small.png" border="1" /><br>
+**Node:** Orchid.Core.List.SortGroupByKey<br>
 (System.Collections.IList,System.Collections.IList,System.Collections.IList)<br>
-Description: Sort and group items into sub-lists based on their like key values<br>
+**Description:** Sort and group items into sub-lists based on their like key values<br>
 <br>
-Input: listList of items to group as sublists<br>
-Input: keysKey values, one per item in the input list, used for grouping the items<br>
-Input: sortedKeysSorted unique keys, used for grouping the items by their key<br>
-Output: groupslist of sublists, with items grouped by like key values<br>
-Output: unique keyskey value corresponding to each group<br>
+**Input:** listList of items to group as sublists<br>
+**Input:** keysKey values, one per item in the input list, used for grouping the items<br>
+**Input:** sortedKeysSorted unique keys, used for grouping the items by their key<br>
+**Output:** groupslist of sublists, with items grouped by like key values<br>
+**Output:** unique keyskey value corresponding to each group<br>
 <search>list;sort;group;sortbykey;groupbykey;</search><br>
 <br>
-<img src="nodeImg/Orchid.Generic.Core.List.IndexOf.Small.png" /> <br>
-Node: Orchid.Core.List.IndexOf<br>
+<img src="nodeImg/Orchid.Generic.Core.List.IndexOf.Small.png" border="1" /><br>
+**Node:** Orchid.Core.List.IndexOf<br>
 (System.Collections.IList,System.String)<br>
-Description: Returns the index (the full path) of the member in nD list<br>
+**Description:** Returns the index (the full path) of the member in nD list<br>
 <br>
-Input: listlist of values<br>
-Input: elementElement<br>
-Output: intList of indicies<br>
+**Input:** listlist of values<br>
+**Input:** elementElement<br>
+**Output:** intList of indicies<br>
 <br>
-<img src="nodeImg/Orchid.Generic.Core.List.GetItemAtIndex.Small.png" /> <br>
-Node: Orchid.Core.List.GetItemAtIndex<br>
+<img src="nodeImg/Orchid.Generic.Core.List.GetItemAtIndex.Small.png" border="1" /><br>
+**Node:** Orchid.Core.List.GetItemAtIndex<br>
 (System.Collections.IList,System.Collections.IList)<br>
-Description: Get an item from the given list that's located at the specified index (the full path) in nD list<br>
+**Description:** Get an item from the given list that's located at the specified index (the full path) in nD list<br>
 <br>
-Input: listlist to fetch an item from<br>
-Input: indexindex of the item to be fetched<br>
-Output: itemitem in the list at the given index<br>
+**Input:** listlist to fetch an item from<br>
+**Input:** indexindex of the item to be fetched<br>
+**Output:** itemitem in the list at the given index<br>
 <br>
-<img src="nodeImg/Orchid.Generic.Core.List.ReplaceItemAtIndex.Small.png" /> <br>
-Node: Orchid.Core.List.ReplaceItemAtIndex<br>
+<img src="nodeImg/Orchid.Generic.Core.List.ReplaceItemAtIndex.Small.png" border="1" /><br>
+**Node:** Orchid.Core.List.ReplaceItemAtIndex<br>
 (System.Collections.IList,System.Collections.IList,System.Object)<br>
-Description: Replace an item from the given list that's located at the specified index (the full path) in nD list<br>
+**Description:** Replace an item from the given list that's located at the specified index (the full path) in nD list<br>
 <br>
-Input: listlist to replace an item in<br>
-Input: indexindex of the item to be replaced<br>
-Input: itemthe item to insert<br>
-Output: listList<br>
+**Input:** listlist to replace an item in<br>
+**Input:** indexindex of the item to be replaced<br>
+**Input:** itemthe item to insert<br>
+**Output:** listList<br>
 <br>
-<img src="nodeImg/Orchid.Generic.Core.List.FilterByKey.Small.png" /> <br>
-Node: Orchid.Core.List.FilterByKey<br>
+<img src="nodeImg/Orchid.Generic.Core.List.FilterByKey.Small.png" border="1" /><br>
+**Node:** Orchid.Core.List.FilterByKey<br>
 (System.Collections.IList,System.Collections.IList,System.Collections.IList,System.Collections.IList)<br>
-Description: Filter two list items based on common key values<br>
+**Description:** Filter two list items based on common key values<br>
 <br>
-Input: list1Items from list 1<br>
-Input: key1Keys from list 1<br>
-Input: list2Items from list 2<br>
-Input: key2Keys from list 2<br>
-Output: listAListA<br>
-Output: listBListB<br>
-Output: keyKey<br>
+**Input:** list1Items from list 1<br>
+**Input:** key1Keys from list 1<br>
+**Input:** list2Items from list 2<br>
+**Input:** key2Keys from list 2<br>
+**Output:** listAListA<br>
+**Output:** listBListB<br>
+**Output:** keyKey<br>
 <br>
-<img src="nodeImg/Orchid.Generic.Core.List.SummationByKey.Small.png" /> <br>
-Node: Orchid.Core.List.SummationByKey<br>
+<img src="nodeImg/Orchid.Generic.Core.List.SummationByKey.Small.png" border="1" /><br>
+**Node:** Orchid.Core.List.SummationByKey<br>
 (System.Collections.IList,System.Collections.IList)<br>
-Description: Summarize items and group by key values<br>
+**Description:** Summarize items and group by key values<br>
 <br>
-Input: listList of items as int and double to group and summarize as sublists<br>
-Input: keysKey values, one per item in the input list, used for grouping the items<br>
-Output: summarized groupslist of sublist, with items grouped and summarized by like key values<br>
-Output: unique keyskey value corresponding to each group<br>
+**Input:** listList of items as int and double to group and summarize as sublists<br>
+**Input:** keysKey values, one per item in the input list, used for grouping the items<br>
+**Output:** summarized groupslist of sublist, with items grouped and summarized by like key values<br>
+**Output:** unique keyskey value corresponding to each group<br>
 <search>list;group;summarize;summationbykey;</search><br>
 <br>
-<img src="nodeImg/Orchid.Generic.Core.List.GroupByEqual.Small.png" /> <br>
-Node: Orchid.Core.List.GroupByEqual<br>
+<img src="nodeImg/Orchid.Generic.Core.List.GroupByEqual.Small.png" border="1" /><br>
+**Node:** Orchid.Core.List.GroupByEqual<br>
 (System.Collections.IList)<br>
-Description: Group items into sub-lists based on being equal<br>
+**Description:** Group items into sub-lists based on being equal<br>
 <br>
-Input: listList of items to group as sublists<br>
-Output: groupslist of sublist, with items grouped by like key values<br>
-Output: unique keyskey value corresponding to each group<br>
+**Input:** listList of items to group as sublists<br>
+**Output:** groupslist of sublist, with items grouped by like key values<br>
+**Output:** unique keyskey value corresponding to each group<br>
 <search>list;group;equal;groupbyequal;</search><br>
 <br>
-<br>
 ### Hierarchy: Orchid.Core.Object
-Description: Objects methods for core processes<br>
+**Description:** Objects methods for core processes<br>
 <br>
-<br>
-<img src="nodeImg/Orchid.Generic.Core.Object.Hashing.Small.png" /> <br>
-Node: Orchid.Core.Object.Hashing<br>
+<img src="nodeImg/Orchid.Generic.Core.Object.Hashing.Small.png" border="1" /><br>
+**Node:** Orchid.Core.Object.Hashing<br>
 (System.Object)<br>
-Description: Input is transferred to output along with its hassing value.<br>
+**Description:** Input is transferred to output along with its hassing value.<br>
 <br>
-Input: elementelement<br>
-Output: ElementElement<br>
-Output: hashingHashing value<br>
+**Input:** elementelement<br>
+**Output:** ElementElement<br>
+**Output:** hashingHashing value<br>
 <br>
-<br>
-<img src="nodeImg/Orchid.Revit.Core.Object.ToAutodeskElement.Small.png" /> <br>
-Node: Orchid.Core.Object.ToAutodeskElement<br>
+<img src="nodeImg/Orchid.Revit.Core.Object.ToAutodeskElement.Small.png" border="1" /><br>
+**Node:** Orchid.Core.Object.ToAutodeskElement<br>
 (Revit.Elements.Element)<br>
-Description: Convert Dynamo elements to Autodesk Revit elements<br>
+**Description:** Convert Dynamo elements to Autodesk Revit elements<br>
 <br>
-Input: element --> Revit.Elements.Element<br>
-Output: Element --> Autodesk.DB.Element<br>
+**Input:** element --> Revit.Elements.Element<br>
+**Output:** Element --> Autodesk.DB.Element<br>
 <br>
-<img src="nodeImg/Orchid.Revit.Core.Object.ToDynamoElement.Small.png" /> <br>
-Node: Orchid.Core.Object.ToDynamoElement<br>
+<img src="nodeImg/Orchid.Revit.Core.Object.ToDynamoElement.Small.png" border="1" /><br>
+**Node:** Orchid.Core.Object.ToDynamoElement<br>
 (Autodesk.DB.Element)<br>
-Description: Convert Autodesk Revit elements to Dynamo elements<br>
+**Description:** Convert Autodesk Revit elements to Dynamo elements<br>
 <br>
-Input: element --> Autodesk.DB.Element<br>
-Output: Element --> Revit.Elements.Element<br>
-<br>
+**Input:** element --> Autodesk.DB.Element<br>
+**Output:** Element --> Revit.Elements.Element<br>
 <br>
 ### Hierarchy: Orchid.Core.Scripting
-Description: Scripting methods for core processes<br>
+**Description:** Scripting methods for core processes<br>
 <br>
+<img src="nodeImg/Orchid.Generic.Core.Scripting.DynamoPackagesPath.Small.png" border="1" /><br>
+**Node:** Orchid.Core.Scripting.DynamoPackagesPath<br>
+**Description:** Get the path to the Dynamo package root folder.<br>
 <br>
-<img src="nodeImg/Orchid.Generic.Core.Scripting.DynamoPackagesPath.Small.png" /> <br>
-Node: Orchid.Core.Scripting.DynamoPackagesPath<br>
-Description: Get the path to the Dynamo package root folder.<br>
+**Output:** stringPath<br>
 <br>
-Output: stringPath<br>
+<img src="nodeImg/Orchid.Generic.Core.Scripting.DynamoDefinitionsPath.Small.png" border="1" /><br>
+**Node:** Orchid.Core.Scripting.DynamoDefinitionsPath<br>
+**Description:** Get the path to the Dynamo definition root folder.<br>
 <br>
-<img src="nodeImg/Orchid.Generic.Core.Scripting.DynamoDefinitionsPath.Small.png" /> <br>
-Node: Orchid.Core.Scripting.DynamoDefinitionsPath<br>
-Description: Get the path to the Dynamo definition root folder.<br>
+**Output:** stringPath<br>
 <br>
-Output: stringPath<br>
-<br>
-<img src="nodeImg/Orchid.Generic.Core.Scripting.ScriptFileReader.Small.png" /> <br>
-Node: Orchid.Core.Scripting.ScriptFileReader<br>
+<img src="nodeImg/Orchid.Generic.Core.Scripting.ScriptFileReader.Small.png" border="1" /><br>
+**Node:** Orchid.Core.Scripting.ScriptFileReader<br>
 (System.String,System.String,System.Boolean)<br>
-Description: Read 'script' file content, with refreshing option.<br>
+**Description:** Read 'script' file content, with refreshing option.<br>
 <br>
-Input: pathPath to file. Note: do not send a list of files as input!<br>
-Input: fileFilename including file extension<br>
-Input: refreshToggle true/false for refreshing<br>
-Output: scriptScript<br>
+**Input:** pathPath to file. Note: do not send a list of files as input!<br>
+**Input:** fileFilename including file extension<br>
+**Input:** refreshToggle true/false for refreshing<br>
+**Output:** scriptScript<br>
