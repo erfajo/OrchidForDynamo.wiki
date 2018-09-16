@@ -12,7 +12,7 @@
 Description: Directory methods for core processes<br>
 <br>
 <img src="nodeImg/Orchid.Generic.Core.Directory.ContentsAll.Small.png" border="1"><br>
-Node: Orchid.Core.Directory.ContentsAll<br>
+**Node:** Orchid.Core.Directory.ContentsAll<br>
 (System.String,System.String,System.Boolean)<br>
 Description: Get the files in a directory and its subdirectories. Does not<br>
 include hidden or readonly files (and thereby system files).<br>
