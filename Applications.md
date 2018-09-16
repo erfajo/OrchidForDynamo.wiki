@@ -1,5 +1,3 @@
-## Applications  
-  
 ### Hierarchy: Orchid.Applications.Sigma
 **Description:** Sigma methods<br>
 <br>
@@ -18,7 +16,7 @@ _(System.Object,System.Collections.IList,System.Boolean,System.Collections.IList
 <br>
 **Input:** documentSigma Estimate document, default is the active Sigma project<br>
 **Input:** branchRootBranch root where data should be written (or None)_<br>
-**Input:** clearingCleaning sub component(s)_<br>
+**Input:** clearingCleaning sub component(s)<br>
 **Input:** componentData from (Sigma) Component node<br>
 **Output:** watchAdd a watch node to verify the data processing<br>
 <br>
@@ -46,7 +44,7 @@ _(System.Collections.IList,System.Collections.IList,System.String,System.String,
 **Description:** Create Sigma Estimate component data<br>
 <br>
 **Input:** componentTree --> List containing the structure as strings {"number","text"}. At least one 'level' is needed!<br>
-**Input:** element --> Element(s)_<br>
+**Input:** element --> Element(s)<br>
 **Input:** parameterName --> Property identity field for Sigma<br>
 **Input:** revitUnit --> Element quantity (Pcs, Length, Area, Volume)_<br>
 **Input:** sigmaUnit --> Unit identifier for Sigma<br>
@@ -60,7 +58,7 @@ _(System.Collections.IList,System.Collections.IList,System.String,System.Double,
 **Description:** Create Sigma Estimate component data by quantity<br>
 <br>
 **Input:** componentTreeList containing the structure as strings {"number","text"}. At least one 'level' is needed!<br>
-**Input:** elementElement(s)_<br>
+**Input:** elementElement(s)<br>
 **Input:** parameterNameProperty identity field for Sigma<br>
 **Input:** quantityQuantity as numeric value<br>
 **Input:** sigmaUnitUnit identifier for Sigma<br>
