@@ -13,7 +13,7 @@ _(System.Collections.IList{Autodesk.DB.Document})_<br>
 <img src="nodeImg/Orchid.Revit.Elements.Selection.ElementByCategory.Small.png" border="1" /><br>
 **Node:** Orchid.Elements.Selection.ElementByCategory<br>
 _(System.Collections.IList{Autodesk.DB.Document},System.Collections.IList)_<br>
-**Description:**Get all elements by category in document, return element grouped by category.<br>
+**Description:** Get all elements by category in document, return element grouped by category.<br>
 <br>
 **Input:** document --> Autodesk.DB.Document<br>
 **Input:** category --> Category<br>
