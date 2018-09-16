@@ -1,7 +1,7 @@
 ### Hierarchy: Orchid.Applications.Sigma
 **Description:** Sigma methods<br>
 <br>
-<img src="nodeImg/Orchid.Generic.Applications.Sigma.Document.Small.png" style="background-color:black"><br>
+<img src="nodeImg/Orchid.Generic.Applications.Sigma.Document.Small.png" style="background-color: #cccccc"><br>
 **Node:** Orchid.Applications.Sigma.Document<br>
 _(System.String)_<br>
 **Description:** Open Sigma Estimate project file or create a new empty Sigma document <br>
