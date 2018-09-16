@@ -5,7 +5,7 @@
 [Elements](.#orchid-elements)  
 [FamilyDocument](.#orchid-familydocument)  
   
-[Applications](applications.md)  
+[Applications](Applications.md)  
 [Core](.#orchid-core)  
 [Elements](.#orchid-elements)  
 [FamilyDocument](.#orchid-familydocument) 
