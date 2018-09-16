@@ -46,7 +46,7 @@ _(System.Collections.IList,System.Collections.IList,System.String,System.String,
 **Input:** componentTree --> List containing the structure as strings {"number","text"}. At least one 'level' is needed!<br>
 **Input:** element --> Element(s)<br>
 **Input:** parameterName --> Property identity field for Sigma<br>
-**Input:** revitUnit --> Element quantity (Pcs, Length, Area, Volume)_<br>
+**Input:** revitUnit --> Element quantity (Pcs, Length, Area, Volume)<br>
 **Input:** sigmaUnit --> Unit identifier for Sigma<br>
 **Input:** sigmaRegulation --> Regulation for the Sigma Component<br>
 **Input:** instance --> Component as instances or summarized/nTrue select Data to be Instances, False select Data to be summarized<br>
