@@ -15,7 +15,7 @@ _(System.Object,System.Collections.IList,System.Boolean,System.Collections.IList
 **Description:** Set Revit data in Sigma Estimate project<br>
 <br>
 **Input:** documentSigma Estimate document, default is the active Sigma project<br>
-**Input:** branchRootBranch root where data should be written (or None)_<br>
+**Input:** branchRootBranch root where data should be written (or None)<br>
 **Input:** clearingCleaning sub component(s)<br>
 **Input:** componentData from (Sigma) Component node<br>
 **Output:** watchAdd a watch node to verify the data processing<br>
