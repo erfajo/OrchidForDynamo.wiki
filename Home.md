@@ -236,7 +236,7 @@ Hierarchy: Orchid.Core.Directory
 Description: Directory methods for core processes  
   
   
-<img src="Orchid.Generic.Core.Directory.ContentsAll.Small.png" />  
+<img src="nodesImg/Orchid.Generic.Core.Directory.ContentsAll.Small.png" />  
 Node: Orchid.Core.Directory.ContentsAll  
 (System.String,System.String,System.Boolean)  
 Description: Get the files in a directory and its subdirectories. Does not  
