@@ -1,5 +1,3 @@
-## Orchid Applications  
-  
 ### Hierarchy: Orchid.Applications.Sigma
 **Description:** Sigma methods<br>
 <br>
