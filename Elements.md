@@ -192,7 +192,7 @@ _(System.Collections.IList)_<br>
 _(System.Collections.IList)_<br>
 **Description:** Delete elements<br>
 <br>
-**Input:** element --> <br>
+**Input:** element --> List of elements<br>
 **Output:** watch --> Add a watch node to verify the data processing<br>
 <br>
 <img src="nodeImg/Orchid.Revit.Elements.Element.MaterialDensity.Small.png" border="1" /><br>
@@ -200,7 +200,7 @@ _(System.Collections.IList)_<br>
 _(System.Collections.IList)_<br>
 **Description:** Get material density, return physical and thermal values in SI unit (kg/m3)_<br>
 <br>
-**Input:** material --> <br>
+**Input:** material --> List of materials<br>
 **Output:** physical --> Physical value<br>
 **Output:** thermal --> Thermal value<br>
 **Output:** name --> Name as string<br>

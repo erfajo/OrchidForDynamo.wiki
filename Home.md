@@ -11,6 +11,18 @@
 ### Hierarchy: Orchid.Core.Directory
 **Description:** Directory methods for core processes<br>
 <br>
+<img src="nodeImg/Orchid.Generic.Core.Directory.Current.Small.png" border="1" /><br>
+**Node:** Orchid.Core.Directory.Current<br>
+**Description:** Get current directory<br>
+**Output:** directory --> Directory<br>
+<br>
+<img src="nodeImg/Orchid.Generic.Core.Directory.FromPath.Small.png" border="1" /><br>
+**Node:** Orchid.Core.Directory.FromPath<br>
+_(System.String)_
+**Description:** Creates a directory object from a path, including system variables<br>
+**Input:** path --> Path to the directory<br>
+**Output:** directory --> Directory object<br>
+<br>
 <img src="nodeImg/Orchid.Generic.Core.Directory.ContentsAll.Small.png" border="1" /><br>
 **Node:** Orchid.Core.Directory.ContentsAll<br>
 _(System.String,System.String,System.Boolean)_<br>
@@ -18,9 +30,9 @@ _(System.String,System.String,System.Boolean)_<br>
 include hidden or readonly files (and thereby system files).<br>
 Use string for extension type or * for all filetypes!<br>
 <br>
-**Input:** directoryDirectory to get contents of<br>
-**Input:** searchStringSearch string used to filter results<br>
-**Input:** deepSearchSearch option used to search in all subfolders<br>
+**Input:** directory --> Directory to get contents of<br>
+**Input:** searchString --> Search string used to filter results<br>
+**Input:** deepSearch --> Search option used to search in all subfolders<br>
 **Output:** file --> File<br>
 <br>
 ### Hierarchy: Orchid.Core.Document
@@ -85,6 +97,14 @@ _(System.String)_<br>
 ### Hierarchy: Orchid.Core.File
 **Description:** File methods for core processes<br>
 <br>
+<img src="nodeImg/Orchid.Revit.Core.File.FromPath.Small.png" border="1" /><br>
+**Node:** Orchid.Core.File.FromPath
+_(System.String)_<br>
+**Description:** Creates a file object from a path, including system variables<br>
+<br>
+**Input:** path --> Path to the file<br>
+**Output:** file --> File object<br>
+<br>
 <img src="nodeImg/Orchid.Revit.Core.File.NewProject.Small.png" border="1" /><br>
 **Node:** Orchid.Core.File.NewProject<br>
 _(System.Collections.IList{System.String},System.Collections.IList{System.String})_<br>
@@ -128,11 +148,11 @@ and families is upgraded if needed. Documents will be saved and closed.<br>
 _(System.String,System.String,System.Collections.IList{System.String},System.Collections.IList{System.String})_<br>
 **Description:** Rename file<br>
 <br>
-**Input:** directoryThe directory path as string<br>
-**Input:** extensionThe file extension<br>
-**Input:** sourceNameThe name of the source file<br>
-**Input:** targetNameThe name of the target file<br>
-**Output:** fileFile<br>
+**Input:** directory --> The directory path as string<br>
+**Input:** extension --> The file extension<br>
+**Input:** source --> NameThe name of the source file<br>
+**Input:** targetName --> The name of the target file<br>
+**Output:** file --> File<br>
 <br>
 ### Hierarchy: Orchid.Core.List
 **Description:** List methods for core processes<br>
@@ -142,27 +162,27 @@ _(System.String,System.String,System.Collections.IList{System.String},System.Col
 _(System.Collections.IList,System.Collections.IList)_<br>
 **Description:** Clean nD list<br>
 <br>
-**Input:** listList<br>
-**Input:** searchForItem(s) to search for<br>
-**Output:** listList<br>
+**Input:** list --> List<br>
+**Input:** searchFor --> Item(s) to search for<br>
+**Output:** list --> List<br>
 <img src="nodeImg/Orchid.Generic.Core.List.Replace.Small.png" border="1" /><br>
 **Node:** Orchid.Core.List.Replace<br>
 _(System.Collections.IList,System.Collections.IList,System.Object)_<br>
 **Description:** Replace item in nD list<br>
 <br>
-**Input:** listList<br>
-**Input:** searchForItem(s) to search for<br>
-**Input:** replaceWithReplacement value<br>
-**Output:** listList<br>
+**Input:** list --> List<br>
+**Input:** searchFor --> Item(s) to search for<br>
+**Input:** replaceWith --> Replacement value<br>
+**Output:** list --> List<br>
 <br>
 <img src="nodeImg/Orchid.Generic.Core.List.Sort.Small.png" border="1" /><br>
 **Node:** Orchid.Core.List.Sort<br>
 _(System.Collections.IList,System.Boolean)_<br>
 **Description:** Sort elements using the PC 'locale'. Sort elements recursively preserving elements types and elements structure.<br>
 <br>
-**Input:** listList of values<br>
-**Input:** descendingReturn the list in descending order?<br>
-**Output:** listList<br>
+**Input:** list --> List of values<br>
+**Input:** descending --> Return the list in descending order?<br>
+**Output:** list --> List<br>
 <br>
 <img src="nodeImg/Orchid.Generic.Core.List.SortNatural.Small.png" border="1" /><br>
 **Node:** Orchid.Core.List.SortNatural<br>
@@ -172,83 +192,80 @@ preserving elements types and elements structure.Sort elements in natural<br>
 sort order by splitting digits from string and add leading zeros.<br>
 http://en.wikipedia.org/wiki/Natural_sort_order<br>
 <br>
-**Input:** listlist of values<br>
-**Input:** descendingReturn the list in descending order?<br>
-**Output:** listList<br>
+**Input:** list --> List of values<br>
+**Input:** descending --> Return the list in descending order?<br>
+**Output:** list --> List<br>
 <br>
 <img src="nodeImg/Orchid.Generic.Core.List.SortGroupByKey.Small.png" border="1" /><br>
 **Node:** Orchid.Core.List.SortGroupByKey<br>
 _(System.Collections.IList,System.Collections.IList,System.Collections.IList)_<br>
 **Description:** Sort and group items into sub-lists based on their like key values<br>
 <br>
-**Input:** listList of items to group as sublists<br>
-**Input:** keysKey values, one per item in the input list, used for grouping the items<br>
-**Input:** sortedKeysSorted unique keys, used for grouping the items by their key<br>
-**Output:** groupslist of sublists, with items grouped by like key values<br>
-**Output:** unique keyskey value corresponding to each group<br>
-<search>list;sort;group;sortbykey;groupbykey;</search><br>
+**Input:** list --> List of items to group as sublists<br>
+**Input:** keys --> Key values, one per item in the input list, used for grouping the items<br>
+**Input:** sortedKeys --> Sorted unique keys, used for grouping the items by their key<br>
+**Output:** groups --> List of sublists, with items grouped by like key values<br>
+**Output:** unique keys --> key value corresponding to each group<br>
 <br>
 <img src="nodeImg/Orchid.Generic.Core.List.IndexOf.Small.png" border="1" /><br>
 **Node:** Orchid.Core.List.IndexOf<br>
 _(System.Collections.IList,System.String)_<br>
 **Description:** Returns the index (the full path) of the member in nD list<br>
 <br>
-**Input:** listlist of values<br>
-**Input:** elementElement<br>
-**Output:** intList of indicies<br>
+**Input:** list --> List of values<br>
+**Input:** element --> Element<br>
+**Output:** int --> List of indicies<br>
 <br>
 <img src="nodeImg/Orchid.Generic.Core.List.GetItemAtIndex.Small.png" border="1" /><br>
 **Node:** Orchid.Core.List.GetItemAtIndex<br>
 _(System.Collections.IList,System.Collections.IList)_<br>
 **Description:** Get an item from the given list that's located at the specified index (the full path) in nD list<br>
 <br>
-**Input:** listlist to fetch an item from<br>
-**Input:** indexindex of the item to be fetched<br>
-**Output:** itemitem in the list at the given index<br>
+**Input:** list --> List to fetch an item from<br>
+**Input:** index --> Index of the item to be fetched<br>
+**Output:** item --> Item in the list at the given index<br>
 <br>
 <img src="nodeImg/Orchid.Generic.Core.List.ReplaceItemAtIndex.Small.png" border="1" /><br>
 **Node:** Orchid.Core.List.ReplaceItemAtIndex<br>
 _(System.Collections.IList,System.Collections.IList,System.Object)_<br>
 **Description:** Replace an item from the given list that's located at the specified index (the full path) in nD list<br>
 <br>
-**Input:** listlist to replace an item in<br>
-**Input:** indexindex of the item to be replaced<br>
-**Input:** itemthe item to insert<br>
-**Output:** listList<br>
+**Input:** list --> List to replace an item in<br>
+**Input:** index --> Index of the item to be replaced<br>
+**Input:** item --> The item to insert<br>
+**Output:** list --> List<br>
 <br>
 <img src="nodeImg/Orchid.Generic.Core.List.FilterByKey.Small.png" border="1" /><br>
 **Node:** Orchid.Core.List.FilterByKey<br>
 _(System.Collections.IList,System.Collections.IList,System.Collections.IList,System.Collections.IList)_<br>
 **Description:** Filter two list items based on common key values<br>
 <br>
-**Input:** list1Items from list 1<br>
-**Input:** key1Keys from list 1<br>
-**Input:** list2Items from list 2<br>
-**Input:** key2Keys from list 2<br>
-**Output:** listAListA<br>
-**Output:** listBListB<br>
-**Output:** keyKey<br>
+**Input:** list1 --> Items from list 1<br>
+**Input:** key1 --> Keys from list 1<br>
+**Input:** list2 --> Items from list 2<br>
+**Input:** key2 --> Keys from list 2<br>
+**Output:** listA --> ListA<br>
+**Output:** listB --> ListB<br>
+**Output:** key --> Key<br>
 <br>
 <img src="nodeImg/Orchid.Generic.Core.List.SummationByKey.Small.png" border="1" /><br>
 **Node:** Orchid.Core.List.SummationByKey<br>
 _(System.Collections.IList,System.Collections.IList)_<br>
 **Description:** Summarize items and group by key values<br>
 <br>
-**Input:** listList of items as int and double to group and summarize as sublists<br>
-**Input:** keysKey values, one per item in the input list, used for grouping the items<br>
-**Output:** summarized groupslist of sublist, with items grouped and summarized by like key values<br>
+**Input:** list --> List of items as int and double to group and summarize as sublists<br>
+**Input:** keys --> Key values, one per item in the input list, used for grouping the items<br>
+**Output:** summarized groups --> List of sublist, with items grouped and summarized by like key values<br>
 **Output:** unique keyskey value corresponding to each group<br>
-<search>list;group;summarize;summationbykey;</search><br>
 <br>
 <img src="nodeImg/Orchid.Generic.Core.List.GroupByEqual.Small.png" border="1" /><br>
 **Node:** Orchid.Core.List.GroupByEqual<br>
 _(System.Collections.IList)_<br>
 **Description:** Group items into sub-lists based on being equal<br>
 <br>
-**Input:** listList of items to group as sublists<br>
-**Output:** groupslist of sublist, with items grouped by like key values<br>
-**Output:** unique keyskey value corresponding to each group<br>
-<search>list;group;equal;groupbyequal;</search><br>
+**Input:** list --> List of items to group as sublists<br>
+**Output:** groups --> List of sublist, with items grouped by like key values<br>
+**Output:** unique keys --> Key value corresponding to each group<br>
 <br>
 ### Hierarchy: Orchid.Core.Object
 **Description:** Objects methods for core processes<br>
@@ -258,9 +275,9 @@ _(System.Collections.IList)_<br>
 _(System.Object)_<br>
 **Description:** Input is transferred to output along with its hassing value.<br>
 <br>
-**Input:** elementelement<br>
-**Output:** ElementElement<br>
-**Output:** hashingHashing value<br>
+**Input:** element --> Element<br>
+**Output:** Element --> Element<br>
+**Output:** hashing --> Hashing value<br>
 <br>
 <img src="nodeImg/Orchid.Revit.Core.Object.ToAutodeskElement.Small.png" border="1" /><br>
 **Node:** Orchid.Core.Object.ToAutodeskElement<br>
@@ -285,23 +302,23 @@ _(Autodesk.DB.Element)_<br>
 **Node:** Orchid.Core.Scripting.DynamoPackagesPath<br>
 **Description:** Get the path to the Dynamo package root folder.<br>
 <br>
-**Output:** stringPath<br>
+**Output:** string --> Path<br>
 <br>
 <img src="nodeImg/Orchid.Generic.Core.Scripting.DynamoDefinitionsPath.Small.png" border="1" /><br>
 **Node:** Orchid.Core.Scripting.DynamoDefinitionsPath<br>
 **Description:** Get the path to the Dynamo definition root folder.<br>
 <br>
-**Output:** stringPath<br>
+**Output:** string --> Path<br>
 <br>
 <img src="nodeImg/Orchid.Generic.Core.Scripting.ScriptFileReader.Small.png" border="1" /><br>
 **Node:** Orchid.Core.Scripting.ScriptFileReader<br>
 _(System.String,System.String,System.Boolean)_<br>
 **Description:** Read 'script' file content, with refreshing option.<br>
 <br>
-**Input:** pathPath to file. Note: do not send a list of files as input!<br>
-**Input:** fileFilename including file extension<br>
-**Input:** refreshToggle true/false for refreshing<br>
-**Output:** scriptScript<br>
+**Input:** path --> Path to file. Note: do not send a list of files as input!<br>
+**Input:** file --> Filename including file extension<br>
+**Input:** refresh --> Toggle true/false for refreshing<br>
+**Output:** script --> Script<br>
 <br>
 <br>
 ## Elements  
@@ -500,7 +517,7 @@ _(System.Collections.IList)_<br>
 _(System.Collections.IList)_<br>
 **Description:** Delete elements<br>
 <br>
-**Input:** element --> <br>
+**Input:** element --> List of elements<br>
 **Output:** watch --> Add a watch node to verify the data processing<br>
 <br>
 <img src="nodeImg/Orchid.Revit.Elements.Element.MaterialDensity.Small.png" border="1" /><br>
@@ -508,7 +525,7 @@ _(System.Collections.IList)_<br>
 _(System.Collections.IList)_<br>
 **Description:** Get material density, return physical and thermal values in SI unit (kg/m3)_<br>
 <br>
-**Input:** material --> <br>
+**Input:** material --> List of materials<br>
 **Output:** physical --> Physical value<br>
 **Output:** thermal --> Thermal value<br>
 **Output:** name --> Name as string<br>
@@ -794,42 +811,42 @@ _(System.Collections.IList{Autodesk.DB.Document},System.Collections.IList{Revit.
 ### Hierarchy: Orchid.Applications.Sigma
 **Description:** Sigma methods<br>
 <br>
-<img src="nodeImg/Orchid.Generic.Applications.Sigma.Document.Small.png" border="1" /><br>
+<img src="nodeImg/Orchid.Generic.Applications.Sigma.Document.Small.png" border="2"><br>
 **Node:** Orchid.Applications.Sigma.Document<br>
 _(System.String)_<br>
 **Description:** Open Sigma Estimate project file or create a new empty Sigma document <br>
 <br>
-**Input:** filePath and Filename for Sigma Estimate document (file) including extension!, default will create a new empty Sigma document<br>
-**Output:** documentSigma Estimate document<br>
+**Input:** file --> Path and Filename for Sigma Estimate document (file) including extension!, default will create a new empty Sigma document<br>
+**Output:** document --> Sigma Estimate document<br>
 <br>
-<img src="nodeImg/Orchid.Generic.Applications.Sigma.SetData.Small.png" border="1" /><br>
+<img src="nodeImg/Orchid.Generic.Applications.Sigma.SetData.Small.png" border="1"><br>
 **Node:** Orchid.Applications.Sigma.SetData<br>
 _(System.Object,System.Collections.IList,System.Boolean,System.Collections.IList)_<br>
 **Description:** Set Revit data in Sigma Estimate project<br>
 <br>
-**Input:** documentSigma Estimate document, default is the active Sigma project<br>
-**Input:** branchRootBranch root where data should be written (or None)<br>
-**Input:** clearingCleaning sub component(s)<br>
-**Input:** componentData from (Sigma) Component node<br>
-**Output:** watchAdd a watch node to verify the data processing<br>
+**Input:** document --> Sigma Estimate document, default is the active Sigma project<br>
+**Input:** branch --> RootBranch root where data should be written (or None)<br>
+**Input:** clearing -->  --> Cleaning sub component(s)<br>
+**Input:** component --> Data from (Sigma) Component node<br>
+**Output:** watch --> Add a watch node to verify the data processing<br>
 <br>
 <img src="nodeImg/Orchid.Generic.Applications.Sigma.Clearing.Small.png" border="1" /><br>
 **Node:** Orchid.Applications.Sigma.Clearing<br>
 _(System.Object,System.Collections.IList)_<br>
 **Description:** Clear a branch in Sigma Estimate for sub component<br>
 <br>
-**Input:** documentSigma Estimate document, default is the active Sigma project<br>
-**Input:** branchBranch where sub component is going to be cleaned<br>
-**Output:** watchAdd a watch node to verify the data processing<br>
+**Input:** document --> Sigma Estimate document, default is the active Sigma project<br>
+**Input:** branch --> Branch where sub component is going to be cleaned<br>
+**Output:** watch --> Add a watch node to verify the data processing<br>
 <br>
 <img src="nodeImg/Orchid.Generic.Applications.Sigma.Delete.Small.png" border="1" /><br>
 **Node:** Orchid.Applications.Sigma.Delete<br>
 _(System.Object,System.Collections.IList)_<br>
 **Description:** Delete a branch in Sigma Estimate<br>
 <br>
-**Input:** documentSigma Estimate document, default is the active Sigma project<br>
-**Input:** branchBranch to be deleted<br>
-**Output:** watchAdd a watch node to verify the data processing<br>
+**Input:** document --> Sigma Estimate document, default is the active Sigma project<br>
+**Input:** branch --> Branch to be deleted<br>
+**Output:** watch --> Add a watch node to verify the data processing<br>
 <br>
 <img src="nodeImg/Orchid.Revit.Applications.Sigma.Component.Small.png" border="1" /><br>
 **Node:** Orchid.Applications.Sigma.Component<br>
@@ -850,11 +867,11 @@ _(System.Collections.IList,System.Collections.IList,System.String,System.String,
 _(System.Collections.IList,System.Collections.IList,System.String,System.Double,System.String,System.Double,System.Boolean)_<br>
 **Description:** Create Sigma Estimate component data by quantity<br>
 <br>
-**Input:** componentTreeList containing the structure as strings {"number","text"}. At least one 'level' is needed!<br>
-**Input:** elementElement(s)<br>
-**Input:** parameterNameProperty identity field for Sigma<br>
-**Input:** quantityQuantity as numeric value<br>
-**Input:** sigmaUnitUnit identifier for Sigma<br>
-**Input:** sigmaRegulationRegulation for the Sigma Component<br>
-**Input:** instanceComponent as instances or summarized/nTrue select Data to be Instances, False select Data to be summarized<br>
-**Output:** componentComponent<br>
+**Input:** componentTree --> List containing the structure as strings {"number","text"}. At least one 'level' is needed!<br>
+**Input:** element --> Element(s)<br>
+**Input:** parameterName --> Property identity field for Sigma<br>
+**Input:** quantity --> Quantity as numeric value<br>
+**Input:** sigmaUnit --> Unit identifier for Sigma<br>
+**Input:** sigmaRegulation --> Regulation for the Sigma Component<br>
+**Input:** instance --> Component as instances or summarized/nTrue select Data to be Instances, False select Data to be summarized<br>
+**Output:** component --> Component<br>
