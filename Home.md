@@ -10,7 +10,7 @@
     </head>
 
     <body><center>
-    <table width="470" border="0" cellpadding="0" cellspacing="0"><tbody>
+    <table border="0" cellpadding="0" cellspacing="0">
         <tr valign="top" align="left"><td><div class="bread">
 
             <h1>Orchid Dictionary</h1>
@@ -891,6 +891,6 @@
             <b>Output:</b> component --> Component<br>
 
         </td></tr>
-    </tbody></table>
+    </table>
   </center></body>
 </html>
