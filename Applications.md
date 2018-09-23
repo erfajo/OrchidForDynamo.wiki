@@ -20,7 +20,7 @@ _(System.Object,System.Collections.IList,System.Boolean,System.Collections.IList
 **Input:** component --> Data from (Sigma) Component node<br>
 **Output:** watch --> Add a watch node to verify the data processing<br>
 <br>
-<img src="nodeImg/Orchid.Generic.Applications.Sigma.Clearing.Small.png" border="1" /><br>
+<img src="nodeImg/Orchid.Generic.Applications.Sigma.Clearing.Small.png"><br>
 **Node:** Orchid.Applications.Sigma.Clearing<br>
 _(System.Object,System.Collections.IList)_<br>
 **Description:** Clear a branch in Sigma Estimate for sub component<br>
@@ -29,7 +29,7 @@ _(System.Object,System.Collections.IList)_<br>
 **Input:** branch --> Branch where sub component is going to be cleaned<br>
 **Output:** watch --> Add a watch node to verify the data processing<br>
 <br>
-<img src="nodeImg/Orchid.Generic.Applications.Sigma.Delete.Small.png" border="1" /><br>
+<img src="nodeImg/Orchid.Generic.Applications.Sigma.Delete.Small.png"><br>
 **Node:** Orchid.Applications.Sigma.Delete<br>
 _(System.Object,System.Collections.IList)_<br>
 **Description:** Delete a branch in Sigma Estimate<br>
@@ -38,7 +38,7 @@ _(System.Object,System.Collections.IList)_<br>
 **Input:** branch --> Branch to be deleted<br>
 **Output:** watch --> Add a watch node to verify the data processing<br>
 <br>
-<img src="nodeImg/Orchid.Revit.Applications.Sigma.Component.Small.png" border="1" /><br>
+<img src="nodeImg/Orchid.Revit.Applications.Sigma.Component.Small.png"><br>
 **Node:** Orchid.Applications.Sigma.Component<br>
 _(System.Collections.IList,System.Collections.IList,System.String,System.String,System.String,System.Double,System.Boolean)_<br>
 **Description:** Create Sigma Estimate component data<br>
@@ -52,7 +52,7 @@ _(System.Collections.IList,System.Collections.IList,System.String,System.String,
 **Input:** instance --> Component as instances or summarized/nTrue select Data to be Instances, False select Data to be summarized<br>
 **Output:** component --> Component<br>
 <br>
-<img src="nodeImg/Orchid.Generic.Applications.Sigma.ComponentByQuantity.Small.png" border="1" /><br>
+<img src="nodeImg/Orchid.Generic.Applications.Sigma.ComponentByQuantity.Small.png"><br>
 **Node:** Orchid.Applications.Sigma.ComponentByQuantity<br>
 _(System.Collections.IList,System.Collections.IList,System.String,System.Double,System.String,System.Double,System.Boolean)_<br>
 **Description:** Create Sigma Estimate component data by quantity<br>

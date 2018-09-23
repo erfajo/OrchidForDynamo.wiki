@@ -5,7 +5,6 @@
 [FamilyDocument](#familydocument)  
 [Applications](#applications)  
 <br>
-<br>
 ## Core  
   
 ### Hierarchy: Orchid.Core.Directory
