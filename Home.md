@@ -1,5 +1,7 @@
 # Orchid Dictionary
+{::nomarkdown}
 
+<!-- HTML CODE-->
 <HTML>
 	<head>
 		<meta http-equiv="content-type" content="text/html;charset=ISO-8859-1">
@@ -894,3 +896,5 @@
     </table>
   </center></body>
 </html>
+
+{:/}
