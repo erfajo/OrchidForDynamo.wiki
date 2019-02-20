@@ -23,9 +23,7 @@ The main idea is, that the BIM manager can maintain--on his/ her personal comput
 What is being handled on a machine level should include privileges for powerusers or admins, by doing this, then “shared” packages cannot be changed. This can be setup in a way so it still works concerning the “read/write” problem. However, this method can be extended into being a “fixmyproblem” executable users can run from start bottom if something occurs. In that case simply skip checking for the version number.
 
 [Dynamo (machine).iss](http://www.ardeco.dk/BlogContent/Dynamo%20(machine).iss) 
-
-```
-Preprocessor variables
+```Preprocessor variables
 ;My Dynamo path
 ;Replace --> (your login)
 #dim sourcePackages[4]
@@ -128,12 +126,10 @@ begin
         result := true
     else
         result := false;
-end;
-```
+end;```
 
 [Dynamo (user).iss](http://www.ardeco.dk/BlogContent/Dynamo%20(user).iss)
-```
-;Preprocessor variables
+```;Preprocessor variables
 ;My Dynamo path
 #dim dynamoPath[2]
 #define dynamoPath[0] "Dynamo\Dynamo Revit\1.3"
@@ -237,5 +233,4 @@ begin
     DynamoXML(ExpandConstant('{userappdata}\{#dynamoPath[1]}\DynamoSettings.xml'),'//CustomPackageFolders',ExpandConstant('{commonappdata}\Dynamo\All'));
     DynamoXML(ExpandConstant('{userappdata}\{#dynamoPath[1]}\DynamoSettings.xml'),'//CustomPackageFolders',ExpandConstant('{commonappdata}\Dynamo\200'));
   end;
-end;
-```
+end;```
