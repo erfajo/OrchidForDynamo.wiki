@@ -42,7 +42,200 @@ Preprocessor variables
 
 [Setup]
 ;SourceDir=..\
+
+;give a valid path where your output exe files should be compiled to!
+OutputDir=userdocs:\SoftDev\
+
+OutputBaseFilename=Dynamo_machine
+AppName=Dynamo
+;Versionnumber must be higher to install updates --> I use dates
+AppVersion=2018.1101.0
+;Replace --> author
+AppCopyright= author
+;Replace --> organization
+AppPublisher= organization
+RestartIfNeededByRun=false
+AllowCancelDuringInstall=false
+CreateAppDir=false
+UsePreviousGroup=false
+AppendDefaultGroupName=false
+SolidCompression=true
+Compression=lzma2/ultra
+InternalCompressLevel=ultra
+Uninstallable=false
+
+;Normally will changes on a computer level in an organization require more than user privileges
+PrivilegesRequired=poweruser
+;PrivilegesRequired=none
+
+[InstallDelete]
+;Clean old packages
+Type: filesandordirs; Name: {#destinationPackages[0]}
+Type: filesandordirs; Name: {#destinationPackages[1]}
+Type: filesandordirs; Name: {#destinationPackages[2]}
+
+[Files]
+;Packages to include
+;Do only select those that shold be common, you might have several more packages installed by yourself
+
+;Version specific packages, means that it takes those that are for either 1.3 og 2.0 environment
+;In the example is all packages in the "source" folder selected!
+Source: {#sourcePackages[1]}\*; DestDir: {#destinationPackages[1]}; Excludes: dyf\backup; Flags: recursesubdirs createallsubdirs
+Source: {#sourcePackages[2]}\*; DestDir: {#destinationPackages[2]}; Excludes: dyf\backup; Flags: recursesubdirs createallsubdirs
+
+;Common packages, means that the package is used both in the 1.3 og 2.0 environment
+;In the example is specific packages in the "source" selected!
+Source: {#sourcePackages[0]}\Dynamic CSharp Interpreter\*; DestDir: {#destinationPackages[0]}\Dynamic CSharp Interpreter; Excludes: dyf\backup; Flags: recursesubdirs createallsubdirs
+Source: {#sourcePackages[0]}\archi-lab.net\*; DestDir: {#destinationPackages[0]}\archi-lab.net; Excludes: dyf\backup; Flags: recursesubdirs createallsubdirs
+Source: {#sourcePackages[0]}\Data-Shapes\*; DestDir: {#destinationPackages[0]}\Data-Shapes; Excludes: dyf\backup; Flags: recursesubdirs createallsubdirs
+Source: {#sourcePackages[0]}\Rhythm\*; DestDir: {#destinationPackages[0]}\Rhythm; Excludes: dyf\backup; Flags: recursesubdirs createallsubdirs
+Source: {#sourcePackages[0]}\spring nodes\*; DestDir: {#destinationPackages[0]}\spring nodes; Excludes: dyf\backup; Flags: recursesubdirs createallsubdirs
+Source: {#sourcePackages[0]}\Ampersand\*; DestDir: {#destinationPackages[0]}\Ampersand; Excludes: dyf\backup; Flags: recursesubdirs createallsubdirs
+Source: {#sourcePackages[0]}\BumbleBee\*; DestDir: {#destinationPackages[0]}\BumbleBee; Excludes: dyf\backup; Flags: recursesubdirs createallsubdirs
+Source: {#sourcePackages[0]}\MEPover\*; DestDir: {#destinationPackages[0]}\MEPover; Excludes: Backup\; Flags: recursesubdirs createallsubdirs
+Source: {#sourcePackages[0]}\Structural Analysis for Dynamo\*; DestDir: {#destinationPackages[0]}\Structural Analysis for Dynamo; Excludes: dyf\backup; Flags: recursesubdirs createallsubdirs
+Source: {#sourcePackages[0]}\Optimo\*; DestDir: {#destinationPackages[0]}\Optimo; Excludes: dyf\backup; Flags: recursesubdirs createallsubdirs
+Source: {#sourcePackages[0]}\Honeybee\*; DestDir: {#destinationPackages[0]}\Honeybee; Excludes: dyf\backup; Flags: recursesubdirs createallsubdirs
+Source: {#sourcePackages[0]}\Ladybug\*; DestDir: {#destinationPackages[0]}\Ladybug; Excludes: dyf\backup; Flags: recursesubdirs createallsubdirs
+
+[Registry]
+;Version number
+;Replace --> (your organization id)
+Root: HKLM; Subkey: Software\(your organization id) ; ValueType: string; ValueName: Dynamo; ValueData: {#SetupSetting("AppVersion")}
+
+[Code]
+//Get the AppVersion
+function CurrentVersion(): String;
+begin
+  Result := ExpandConstant('{#SetupSetting("AppVersion")}');
+end;
+
+//Get the Registry value
+//Replace --> (your organization id)
+function GetInstalledVersion(): String;
+     var
+         InstalledVersion: String;
+     begin
+         InstalledVersion:= '';
+         RegQueryStringValue(HKLM, 'Software\(your organization id)', 'Dynamo', InstalledVersion);
+         Result:= InstalledVersion;
+     end;
+
+//On initialize, check if higher value
+function InitializeSetup(): boolean;
+begin
+    if (GetInstalledVersion() < CurrentVersion()) then
+        result := true
+    else
+        result := false;
+end;
 ```
 
-
 [Dynamo (user).iss](http://www.ardeco.dk/BlogContent/Dynamo%20(user).iss)
+```
+;Preprocessor variables
+;My Dynamo path
+#dim dynamoPath[2]
+#define dynamoPath[0] "Dynamo\Dynamo Revit\1.3"
+#define dynamoPath[1] "Dynamo\Dynamo Revit\2.0"
+
+[Setup]
+SourceDir=..\
+
+;give a valid path where your output exe files should be compiled to!
+OutputDir=userdocs:\SoftDev\
+
+OutputBaseFilename=DTU_Dynamo_user
+AppName=Dynamo
+;Versionnumber must be higher to install updates --> I use dates
+AppVersion=2018.1001.0
+;Replace --> author
+AppCopyright= author
+;Replace --> organization
+AppPublisher= organization
+RestartIfNeededByRun=false
+AllowCancelDuringInstall=false
+CreateAppDir=false
+UsePreviousGroup=false
+AppendDefaultGroupName=false
+SolidCompression=true
+Compression=lzma2/ultra
+InternalCompressLevel=ultra
+Uninstallable=false
+PrivilegesRequired=none
+
+[Files]
+;Default filestructure
+;This part is ONLY needed if dynamo hasnt been installed and activated before this executable is being activated! 
+;look in the attached zip file for default content needed by the executable is runned before dynamo has been activated!
+;Notice the source folder location if you want to use the default (from the zip file) content!
+Source: Content\*.*; DestDir: {userappdata}; Flags: createallsubdirs recursesubdirs; Permissions: powerusers-full
+
+[Registry]
+;Version number
+;Replace --> (your organization id)
+Root: HKCU; Subkey: Software\(your organization id); ValueType: string; ValueName: Dynamo; ValueData: {#SetupSetting("AppVersion")}
+
+[code]
+//Get the AppVersion
+function CurrentVersion(): String;
+begin
+  Result := ExpandConstant('{#SetupSetting("AppVersion")}');
+end;
+
+//Get the Registry value
+//Replace --> (your organization id)
+function GetInstalledVersion(): String;
+     var
+         InstalledVersion: String;
+     begin
+         InstalledVersion:= '';
+         RegQueryStringValue(HKCU, 'Software\(your organization id)', 'Dynamo', InstalledVersion);
+         Result:= InstalledVersion;
+     end;
+
+//On initialize, check if higher value
+function InitializeSetup(): boolean;
+begin
+    if (GetInstalledVersion() < CurrentVersion()) then
+        result := true
+    else
+        result := false;
+end;
+
+//Modify the XML document
+procedure DynamoXML(const AFileName, APath, AValue: string); 
+var
+  XMLDocument, XMLNewNode, XMLRootNode : Variant;   
+begin 
+  XMLDocument := CreateOleObject('Msxml2.DOMDocument.6.0'); 
+  XMLDocument.async := False; 
+  XMLDocument.load(AFileName); 
+  if XMLDocument.parseError.errorCode <> 0 then
+    exit;
+  XMLNewNode := XMLDocument.createElement('string');
+  XMLDocument.setProperty('SelectionLanguage', 'XPath');    
+  XMLRootNode := XMLDocument.selectSingleNode(APath); 
+  XMLRootNode.appendChild (XMLNewNode);
+  XMLRootNode.lastChild.text := AValue; 
+  XMLDocument.save(AFileName);
+end; 
+
+//On exit, modify
+//Replace --> (your organization id)
+procedure CurStepChanged(CurStep: TSetupStep);
+begin
+  if CurStep = ssPostInstall then
+  begin
+    DynamoXML(ExpandConstant('{userappdata}\{#dynamoPath[0]}\DynamoSettings.xml'),'//BackupFiles',ExpandConstant('{userappdata}\Dynamo\Dynamo Revit\backup\backup.DYN'));
+    DynamoXML(ExpandConstant('{userappdata}\{#dynamoPath[0]}\DynamoSettings.xml'),'//CustomPackageFolders',ExpandConstant('{userappdata}\{#dynamoPath[0]}'));
+    DynamoXML(ExpandConstant('{userappdata}\{#dynamoPath[0]}\DynamoSettings.xml'),'//CustomPackageFolders',ExpandConstant('{commonappdata}\Dynamo\All'));
+    DynamoXML(ExpandConstant('{userappdata}\{#dynamoPath[0]}\DynamoSettings.xml'),'//CustomPackageFolders',ExpandConstant('{commonappdata}\Dynamo\130'));
+
+    DynamoXML(ExpandConstant('{userappdata}\{#dynamoPath[1]}\DynamoSettings.xml'),'//BackupFiles',ExpandConstant('{userappdata}\Dynamo\Dynamo Revit\backup\backup.DYN'));
+    DynamoXML(ExpandConstant('{userappdata}\{#dynamoPath[1]}\DynamoSettings.xml'),'//CustomPackageFolders',ExpandConstant('{userappdata}\{#dynamoPath[1]}'));
+    DynamoXML(ExpandConstant('{userappdata}\{#dynamoPath[1]}\DynamoSettings.xml'),'//CustomPackageFolders',ExpandConstant('{commonappdata}\Dynamo\All'));
+    DynamoXML(ExpandConstant('{userappdata}\{#dynamoPath[1]}\DynamoSettings.xml'),'//CustomPackageFolders',ExpandConstant('{commonappdata}\Dynamo\200'));
+  end;
+end;
+```
